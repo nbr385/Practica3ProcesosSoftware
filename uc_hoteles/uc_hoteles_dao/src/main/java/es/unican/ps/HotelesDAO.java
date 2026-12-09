@@ -19,7 +19,16 @@ public class HotelesDAO implements IHotelesDAO {
         if (nombre == null) {
             return null;
         }
-        return em.find(Hotel.class, nombre);
+        List<Hotel> res = em.createQuery("SELECT h FROM Hotel h WHERE h.nombre = :nombre", Hotel.class)
+                .setParameter("nombre", nombre)
+                .getResultList();
+        return res.isEmpty() ? null : res.get(0);
+
+    }
+
+    @Override
+    public Hotel hotelporId(long id) {
+        return em.find(Hotel.class, id);
     }
 
     @Override
@@ -38,22 +47,24 @@ public class HotelesDAO implements IHotelesDAO {
 
     @Override
     public boolean eliminaHotel(Hotel h) {
-        if (h == null || h.getNombre() == null) {
+        if (h == null) {
             return false;
         }
 
-        Hotel gestionado;
+        Hotel borrado = null;
         if (em.contains(h)) {
-            gestionado = h;
-        } else {
-            gestionado = em.find(Hotel.class, h.getNombre());
+            borrado = h;
+        } else if (h.getId() != 0) {
+            borrado = em.find(Hotel.class, h.getId());
+        } else if (h.getNombre() != null) {
+            borrado = hotel(h.getNombre());
         }
 
-        if (gestionado == null) {
+        if (borrado == null) {
             return false;
         }
 
-        em.remove(gestionado);
+        em.remove(borrado);
         return true;
     }
 

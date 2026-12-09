@@ -91,7 +91,7 @@ public class GestionReservasUsuarioTest {
     }
 
     @Test
-    void testConsultarDisponibilidadReservaSolapadaDescuentaYAgotaTipo() {
+    void testConsultarDisponibilidadReservaSolapadaYAgotaTipo() {
         Date entrada = aDate(2026, 7, 10);
         Date salida = aDate(2026, 7, 15);
 

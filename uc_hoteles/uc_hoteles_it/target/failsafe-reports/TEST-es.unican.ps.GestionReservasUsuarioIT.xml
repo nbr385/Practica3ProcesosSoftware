@@ -1,0 +1,735 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-failsafe-plugin/xsd/failsafe-test-report-3.0.xsd" version="3.0" name="es.unican.ps.GestionReservasUsuarioIT" time="35.235" tests="6" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="javax.xml.accessExternalSchema" value="all"/>
+    <property name="jdk.tls.rejectClientInitiatedRenegotiation" value="true"/>
+    <property name="java.specification.version" value="21"/>
+    <property name="jdk.corba.allowOutputStreamSubclass" value="true"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="org.glassfish.embeddable.autoDelete" value="true"/>
+    <property name="com.sun.aas.installRoot" value="C:\glassfish7\glassfish"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="com.sun.aas.productRoot" value="C:\glassfish7"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="org.omg.CORBA.ORBSingletonClass" value="com.sun.corba.ee.impl.orb.ORBSingleton"/>
+    <property name="com.sun.aas.domainName" value="domain1"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\necob\AppData\Local\Temp\surefire6004310725941055382\surefirebooter-20261203181100602_3.jar C:\Users\necob\AppData\Local\Temp\surefire6004310725941055382 2026-12-03T18-11-00_359-jvmRun1 surefire-20261203181100602_1tmp surefire_0-20261203181100602_2tmp"/>
+    <property name="com.sun.aas.configName" value="server-config"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="org.glassfish.jms.InitializeOnDemand" value="true"/>
+    <property name="gosh.args" value="--nointeractive"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.12.1"/>
+    <property name="com.sun.enterprise.security.httpsOutboundKeyAlias" value="s1as"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="javax.rmi.CORBA.StubClass" value="com.sun.corba.ee.impl.javax.rmi.CORBA.StubDelegateImpl"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="osgi.shell.telnet.ip" value="127.0.0.1"/>
+    <property name="jdk.attach.allowAttachSelf" value="true"/>
+    <property name="simple.jacc.provider.JACCRoleMapper.class" value="com.sun.enterprise.security.ee.web.integration.GlassfishRoleMapper"/>
+    <property name="javax.rmi.CORBA.UtilClass" value="com.sun.corba.ee.impl.javax.rmi.CORBA.Util"/>
+    <property name="jdbc.drivers" value="org.apache.derby.jdbc.ClientDriver"/>
+    <property name="javax.net.ssl.trustStore" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/cacerts.p12"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12.1+1-LTS-4"/>
+    <property name="user.name" value="necob"/>
+    <property name="org.glassfish.ejb.embedded.active" value="true"/>
+    <property name="felix.fileinstall.poll" value="5000"/>
+    <property name="java.security.policy" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/server.policy"/>
+    <property name="com.sun.enterprise.config.config_environment_factory_class" value="com.sun.enterprise.config.serverbeans.AppserverConfigEnvironmentFactory"/>
+    <property name="felix.fileinstall.log.level" value="2"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="com.sun.aas.imqLib" value="C:\glassfish7\glassfish\lib\install\applications\jmsra"/>
+    <property name="com.sun.enterprise.jaccprovider.property.repository" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/generated/policy"/>
+    <property name="localRepository" value="C:\Users\necob\.m2\repository"/>
+    <property name="java.io.tmpdir" value="C:\Users\necob\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.12.1"/>
+    <property name="com.sun.aas.instanceRoot" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.util.logging.config.block" value="true"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.12.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Microsoft MPI\Bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\apache-maven-3.9.12\bin;C:\Program Files (x86)\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\Azure Data Studio\bin;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Program Files\WSL\;C:\Users\necob\AppData\Local\Microsoft\WindowsApps;C:\Users\necob\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Azure Data Studio\bin;C:\glassfish7\glassfish\bin;C:\Users\necob\.dotnet\tools;C:\Oracle;;C:\Users\necob\AppData\Local\Programs\DockerDesktop\resources\bin;c:\Users\necob\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;c:\Users\necob\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\necob\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="ANTLR_USE_DIRECT_CLASS_LOADING" value="true"/>
+    <property name="org.glassfish.persistence.embedded.weaving.enabled" value="false"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="felix.fileinstall.dir" value="C:\glassfish7\glassfish/modules/autostart/"/>
+    <property name="java.class.path" value="C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it\target\test-classes;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it\target\uc_hoteles_it-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_common\target\uc_hoteles_common-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_dao\target\uc_hoteles_dao-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_buissnes\target\uc_hoteles_buissnes-1.0-SNAPSHOT.jar;C:\Users\necob\.m2\repository\org\glassfish\main\extras\glassfish-embedded-all\7.1.1\glassfish-embedded-all-7.1.1.jar;C:\Users\necob\.m2\repository\jakarta\platform\jakarta.jakartaee-api\10.0.0\jakarta.jakartaee-api-10.0.0.jar;C:\Users\necob\.m2\repository\jakarta\jms\jakarta.jms-api\3.1.0\jakarta.jms-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\mail\jakarta.mail-api\2.1.0\jakarta.mail-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\authorization\jakarta.authorization-api\2.1.0\jakarta.authorization-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\batch\jakarta.batch-api\2.1.1\jakarta.batch-api-2.1.1.jar;C:\Users\necob\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\10.0.0\jakarta.jakartaee-web-api-10.0.0.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\faces\jakarta.faces-api\4.0.1\jakarta.faces-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.1.0\jakarta.websocket-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.1.0\jakarta.websocket-client-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\necob\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\necob\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\necob\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.1.0\jakarta.interceptor-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.0.1\jakarta.enterprise.cdi-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.0.1\jakarta.enterprise.lang-model-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\necob\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.0.0\jakarta.authentication-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\3.0.0\jakarta.security.enterprise-api-3.0.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.0\junit-jupiter-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\necob\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\necob\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\necob\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.0\junit-jupiter-engine-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\platform\junit-platform-engine\1.11.0\junit-platform-engine-1.11.0.jar;C:\Users\necob\.m2\repository\org\mockito\mockito-core\5.13.0\mockito-core-5.13.0.jar;C:\Users\necob\.m2\repository\net\bytebuddy\byte-buddy\1.15.0\byte-buddy-1.15.0.jar;C:\Users\necob\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.0\byte-buddy-agent-1.15.0.jar;C:\Users\necob\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\necob\.m2\repository\org\projectlombok\lombok\1.18.34\lombok-1.18.34.jar;"/>
+    <property name="com.sun.aas.instanceRootURI" value="file:/C:/Users/necob/AppData/Local/Temp/gfembed6441478100714065218tmp/"/>
+    <property name="jakarta.security.jacc.PolicyConfigurationFactory.provider" value="org.glassfish.exousia.modules.locked.SimplePolicyConfigurationFactory"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="org.glassfish.gmbal.no.multipleUpperBoundsException" value="true"/>
+    <property name="user.variant" value=""/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="surefire.test.class.path" value="C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it\target\test-classes;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it\target\uc_hoteles_it-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_common\target\uc_hoteles_common-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_dao\target\uc_hoteles_dao-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_buissnes\target\uc_hoteles_buissnes-1.0-SNAPSHOT.jar;C:\Users\necob\.m2\repository\org\glassfish\main\extras\glassfish-embedded-all\7.1.1\glassfish-embedded-all-7.1.1.jar;C:\Users\necob\.m2\repository\jakarta\platform\jakarta.jakartaee-api\10.0.0\jakarta.jakartaee-api-10.0.0.jar;C:\Users\necob\.m2\repository\jakarta\jms\jakarta.jms-api\3.1.0\jakarta.jms-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\mail\jakarta.mail-api\2.1.0\jakarta.mail-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\authorization\jakarta.authorization-api\2.1.0\jakarta.authorization-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\batch\jakarta.batch-api\2.1.1\jakarta.batch-api-2.1.1.jar;C:\Users\necob\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\10.0.0\jakarta.jakartaee-web-api-10.0.0.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\faces\jakarta.faces-api\4.0.1\jakarta.faces-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.1.0\jakarta.websocket-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.1.0\jakarta.websocket-client-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\necob\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\necob\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\necob\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.1.0\jakarta.interceptor-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.0.1\jakarta.enterprise.cdi-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.0.1\jakarta.enterprise.lang-model-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\necob\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.0.0\jakarta.authentication-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\3.0.0\jakarta.security.enterprise-api-3.0.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.0\junit-jupiter-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\necob\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\necob\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\necob\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.0\junit-jupiter-engine-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\platform\junit-platform-engine\1.11.0\junit-platform-engine-1.11.0.jar;C:\Users\necob\.m2\repository\org\mockito\mockito-core\5.13.0\mockito-core-5.13.0.jar;C:\Users\necob\.m2\repository\net\bytebuddy\byte-buddy\1.15.0\byte-buddy-1.15.0.jar;C:\Users\necob\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.0\byte-buddy-agent-1.15.0.jar;C:\Users\necob\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\necob\.m2\repository\org\projectlombok\lombok\1.18.34\lombok-1.18.34.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="config.parser" value="com.sun.enterprise.security.ee.jmac.ConfigDomainParser"/>
+    <property name="user.home" value="C:\Users\necob"/>
+    <property name="org.glassfish.embeddable.configFileURI" value="file:/C:/Users/necob/AppData/Local/Temp/domain2285055499730188424xml"/>
+    <property name="user.language" value="es"/>
+    <property name="javax.rmi.CORBA.PortableRemoteObjectClass" value="com.sun.corba.ee.impl.javax.rmi.PortableRemoteObject"/>
+    <property name="felix.fileinstall.bundles.new.start" value="true"/>
+    <property name="com.sun.aas.hostName" value="192.168.56.1"/>
+    <property name="JMS_PROVIDER_PORT" value="7676"/>
+    <property name="jdk.xml.totalEntitySizeLimit" value="50000000"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="com.ctc.wstx.returnNullForDefaultNamespace" value="true"/>
+    <property name="org.omg.CORBA.ORBClass" value="com.sun.corba.ee.impl.orb.ORBImpl"/>
+    <property name="surefire.real.class.path" value="C:\Users\necob\AppData\Local\Temp\surefire6004310725941055382\surefirebooter-20261203181100602_3.jar"/>
+    <property name="eclipselink.security.usedoprivileged" value="true"/>
+    <property name="org.glassfish.embeddable.installRoot" value="C:\glassfish7\glassfish"/>
+    <property name="com.sun.aas.instanceName" value="server"/>
+    <property name="org.glassfish.additionalOSGiBundlesToStart" value="org.apache.felix.shell,org.apache.felix.gogo.runtime,org.apache.felix.gogo.shell,org.apache.felix.gogo.command,org.apache.felix.shell.remote,org.apache.felix.fileinstall"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="com.sun.aas.installRootURI" value="file:/C:/glassfish7/glassfish/"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="osgi.shell.telnet.maxconn" value="1"/>
+    <property name="felix.fileinstall.bundles.startTransient" value="true"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="com.sun.aas.javaRoot" value="C:\Program Files\Java\jdk-21.0.12.1"/>
+    <property name="javax.net.ssl.keyStore" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/keystore.p12"/>
+    <property name="java.security.auth.login.config" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/login.conf"/>
+    <property name="felix.fileinstall.disableConfigSave" value="false"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="user.dir" value="C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="javax.management.builder.initial" value="com.sun.enterprise.v3.admin.AppServerMBeanServerBuilder"/>
+    <property name="osgi.shell.telnet.port" value="6666"/>
+    <property name="java.util.logging.manager" value="org.glassfish.main.jul.GlassFishLogManager"/>
+    <property name="glassfish.version" value="Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc)"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vm.version" value="21.0.12.1+1-LTS-4"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testConsultarDisponibilidadReservaFueraDeRangoNoSolapa" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.509">
+    <system-err><![CDATA[dic 03, 2026 6:11:02 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+INFO: [EJBContainerProviderImpl] Using installation location C:\glassfish7\glassfish
+dic 03, 2026 6:11:02 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+INFO: [EJBContainerProviderImpl] Using config file location: file:/C:/Users/necob/AppData/Local/Temp/domain2285055499730188424xml
+dic 03, 2026 6:11:02 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+INFO: [EJBContainerProviderImpl] Using runtime class: class org.glassfish.main.boot.embedded.EmbeddedGlassFishRuntime
+dic 03, 2026 6:11:13 P. M. com.sun.enterprise.v3.server.CommonClassLoaderServiceImpl findDerbyJars
+INFO: Cannot find javadb client jar file, derby jdbc driver will not be available by default: DerbyDB home is not set.
+dic 03, 2026 6:11:23 P. M. com.sun.enterprise.v3.server.SystemTasksImpl postConstruct
+INFO: Loaded server named: server
+dic 03, 2026 6:11:23 P. M. org.glassfish.security.services.impl.authorization.AuthorizationServiceImpl initialize
+INFO: Authorization Service has successfully initialized.
+dic 03, 2026 6:11:23 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
+INFO: Realm [admin-realm] of classtype [com.sun.enterprise.security.auth.realm.file.FileRealm] successfully created.
+dic 03, 2026 6:11:23 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
+INFO: Realm [file] of classtype [com.sun.enterprise.security.auth.realm.file.FileRealm] successfully created.
+dic 03, 2026 6:11:23 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
+INFO: Realm [certificate] of classtype [com.sun.enterprise.security.auth.realm.certificate.CertificateRealm] successfully created.
+dic 03, 2026 6:11:24 P. M. org.hibernate.validator.internal.util.Version <clinit>
+INFO: HV000001: Hibernate Validator null
+dic 03, 2026 6:11:24 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
+INFO: Setting system property org.glassfish.embeddable.configFileURI from GlassFish properties, it doesn't match any known property
+dic 03, 2026 6:11:24 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
+INFO: Setting system property org.glassfish.persistence.embedded.weaving.enabled from GlassFish properties, it doesn't match any known property
+dic 03, 2026 6:11:24 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
+INFO: Setting system property org.glassfish.embeddable.autoDelete from GlassFish properties, it doesn't match any known property
+dic 03, 2026 6:11:25 P. M. com.sun.enterprise.v3.server.AppServerStartup postStartupJob
+INFO: Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc) startup time: Embedded (21.784 ms), startup services (941 ms), total (22.725 ms)
+dic 03, 2026 6:11:25 P. M. com.sun.enterprise.connectors.jms.util.JmsRaUtil upgradeIfNecessary
+INFO: No JMS RA installation RAR found on path C:\glassfish7\glassfish\lib\install\applications\jmsra\imqjmsra.rar. Nothing for upgrade.
+dic 03, 2026 6:11:25 P. M. org.glassfish.admin.mbeanserver.JMXStartupService$JMXConnectorsStarterThread run
+INFO: JMXStartupService has disabled JMXConnector system
+dic 03, 2026 6:11:25 P. M. org.glassfish.admin.mbeanserver.JMXStartupService shutdown
+INFO: JMXStartupService and JMXConnectors have been shut down.
+dic 03, 2026 6:11:25 P. M. com.sun.enterprise.v3.server.AppServerStartup stop
+INFO: Shutdown procedure finished
+dic 03, 2026 6:11:26 P. M. com.sun.enterprise.v3.server.AppServerStartup postStartupJob
+INFO: Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc) startup time: Embedded (23.207 ms), startup services (23 ms), total (23.230 ms)
+dic 03, 2026 6:11:26 P. M. org.glassfish.admin.mbeanserver.JMXStartupService$JMXConnectorsStarterThread run
+INFO: JMXStartupService has disabled JMXConnector system
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+INFO: ... skipping entry with a Manifest file with a special attribute: glassfish-embedded-all-7.1.1.jar
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.ejb-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.persistence-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.interceptor-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.resource-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding opentest4j-1.3.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.servlet-api-6.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.enterprise.lang-model-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.annotation-api-2.1.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.jakartaee-api-10.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-engine-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding byte-buddy-agent-1.15.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding objenesis-3.3.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_dao-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? true isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.batch-api-2.1.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.jakartaee-web-api-10.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.json-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_common-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.mail-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.websocket-client-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.inject-api-2.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.authentication-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.ws.rs-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-platform-commons-1.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding lombok-1.18.34.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-platform-engine-1.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_it-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.authorization-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.el-api-5.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding apiguardian-api-1.1.2.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.activation-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.validation-api-3.0.2.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.transaction-api-2.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.security.enterprise-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.servlet.jsp.jstl-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-params-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-api-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding mockito-core-5.13.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.faces-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.websocket-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding test-classes to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.enterprise.cdi-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.jms-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_buissnes-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? true isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding byte-buddy-1.15.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.servlet.jsp-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.json.bind-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [EJBContainerImpl] Deploying app: C:\Users\necob\AppData\Local\Temp\ejb-app7825040069478786913
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [EJBContainerImpl] GlassFish status: STARTED
+dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [EJBContainerImpl] Deploying as a File
+dic 03, 2026 6:11:30 P. M. org.glassfish.enterprise.iiop.api.GlassFishORBHelper postConstruct
+INFO: GlassFishORBLocator created.
+dic 03, 2026 6:11:30 P. M. com.sun.enterprise.security.SecurityLifecycle <init>
+INFO: Java security manager is disabled.
+dic 03, 2026 6:11:30 P. M. com.sun.enterprise.security.SecurityLifecycle onInitialization
+INFO: Entering Security Startup Service.
+dic 03, 2026 6:11:30 P. M. com.sun.enterprise.security.PolicyLoader loadPolicy
+INFO: Loading policy provider org.glassfish.exousia.modules.locked.SimplePolicyProvider.
+dic 03, 2026 6:11:31 P. M. com.sun.enterprise.security.SecurityLifecycle onInitialization
+INFO: Security Service(s) started successfully.
+dic 03, 2026 6:11:31 P. M. jakarta.enterprise.resource.resourceadapter.com.sun.enterprise.connectors.service
+INFO: Probably the pool PoolInfo[jndiName=UCHotelesPool, applicationName=null, moduleName=null] is not yet initialized (lazy-loading), trying to check ...
+dic 03, 2026 6:11:31 P. M. jakarta.enterprise.resource.resourceadapter.com.sun.enterprise.resource.pool
+INFO: Created connection pool and added it to PoolManager: Pool [PoolInfo[jndiName=UCHotelesPool, applicationName=null, moduleName=null]] PoolSize=0  FreeResources=0  QueueSize=0 matching=off validation=off
+dic 03, 2026 6:11:32 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+INFO: EclipseLink, version: Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce
+dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles.server
+WARNING: Failed to find MBean Server: null or empty List returned from MBeanServerFactory.findMBeanServer(null)
+dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+WARNING: 
+Local Exception Stack: 
+Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLException: Duplicate foreign key constraint name 'FK_ReservasTipoHabitacion_ReservaTipoHabitacion_FK'
+Error Code: 1826
+Call: ALTER TABLE ReservasTipoHabitacion ADD CONSTRAINT FK_ReservasTipoHabitacion_ReservaTipoHabitacion_FK FOREIGN KEY (ReservaTipoHabitacion_FK) REFERENCES Reservas (ID)
+Query: DataModifyQuery(sql="ALTER TABLE ReservasTipoHabitacion ADD CONSTRAINT FK_ReservasTipoHabitacion_ReservaTipoHabitacion_FK FOREIGN KEY (ReservaTipoHabitacion_FK) REFERENCES Reservas (ID)")
+	at org.eclipse.persistence.exceptions.DatabaseException.sqlException(DatabaseException.java:334)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:919)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeNoSelect(DatabaseAccessor.java:981)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.basicExecuteCall(DatabaseAccessor.java:642)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeCall(DatabaseAccessor.java:569)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.basicExecuteCall(AbstractSession.java:2067)
+	at org.eclipse.persistence.sessions.server.ServerSession.executeCall(ServerSession.java:611)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeCall(DatasourceCallQueryMechanism.java:280)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeCall(DatasourceCallQueryMechanism.java:266)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeNoSelectCall(DatasourceCallQueryMechanism.java:323)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeNoSelect(DatasourceCallQueryMechanism.java:294)
+	at org.eclipse.persistence.queries.DataModifyQuery.executeDatabaseQuery(DataModifyQuery.java:88)
+	at org.eclipse.persistence.queries.DatabaseQuery.execute(DatabaseQuery.java:913)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.internalExecuteQuery(AbstractSession.java:3396)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1860)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1842)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1792)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.priviledgedExecuteNonSelectingCall(AbstractSession.java:5143)
+	at org.eclipse.persistence.tools.schemaframework.TableDefinition.createForeignConstraintsOnDatabase(TableDefinition.java:955)
+	at org.eclipse.persistence.tools.schemaframework.SchemaManager.createForeignConstraints(SchemaManager.java:198)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.createConstraints(TableCreator.java:125)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.createConstraints(TableCreator.java:102)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTables(TableCreator.java:573)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTablesAndConstraints(TableCreator.java:439)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTables(TableCreator.java:430)
+	at org.eclipse.persistence.tools.schemaframework.SchemaManager.extendDefaultTables(SchemaManager.java:1199)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryProvider.generateDefaultTables(EntityManagerFactoryProvider.java:122)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDLToDatabase(EntityManagerSetupImpl.java:4762)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDL(EntityManagerSetupImpl.java:4690)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDL(EntityManagerSetupImpl.java:4590)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.deploy(EntityManagerSetupImpl.java:815)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryDelegate.getAbstractSession(EntityManagerFactoryDelegate.java:226)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryDelegate.createEntityManagerImpl(EntityManagerFactoryDelegate.java:340)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryImpl.createEntityManagerImpl(EntityManagerFactoryImpl.java:343)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryImpl.createEntityManager(EntityManagerFactoryImpl.java:306)
+	at org.glassfish.persistence.jpa.JPADeployer$2.visitPUD(JPADeployer.java:470)
+	at org.glassfish.persistence.jpa.JPADeployer$PersistenceUnitDescriptorIterator.iteratePUDs(JPADeployer.java:545)
+	at org.glassfish.persistence.jpa.JPADeployer.iterateInitializedPUsAtApplicationPrepare(JPADeployer.java:521)
+	at org.glassfish.persistence.jpa.JPADeployer.event(JPADeployer.java:206)
+	at org.glassfish.kernel.event.EventsImpl$Listener.event(EventsImpl.java:185)
+	at org.glassfish.kernel.event.EventsImpl.send(EventsImpl.java:142)
+	at com.sun.enterprise.v3.server.ApplicationLifecycle.deploy(ApplicationLifecycle.java:519)
+	at com.sun.enterprise.v3.server.ApplicationLifecycle.deploy(ApplicationLifecycle.java:256)
+	at org.glassfish.deployment.admin.DeployCommand.execute(DeployCommand.java:475)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2$1.run(CommandRunnerImpl.java:549)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2$1.run(CommandRunnerImpl.java:545)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:453)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2.execute(CommandRunnerImpl.java:545)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$3.run(CommandRunnerImpl.java:574)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$3.run(CommandRunnerImpl.java:566)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:453)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl.doCommand(CommandRunnerImpl.java:566)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl.doCommand(CommandRunnerImpl.java:1441)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:187)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:166)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:159)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:49)
+	at com.sun.enterprise.admin.cli.embeddable.DeployerImpl.deploy(DeployerImpl.java:114)
+	at org.glassfish.ejb.embedded.EJBContainerImpl.deploy(EJBContainerImpl.java:119)
+	at org.glassfish.ejb.embedded.EJBContainerProviderImpl.createEJBContainer(EJBContainerProviderImpl.java:125)
+	at jakarta.ejb.embeddable.EJBContainer.createEJBContainer(EJBContainer.java:91)
+	at es.unican.ps.GestionReservasUsuarioIT.initContainer(GestionReservasUsuarioIT.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:766)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptLifecycleMethod(TimeoutExtension.java:128)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptBeforeAllMethod(TimeoutExtension.java:70)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeBeforeAllMethods$14(ClassBasedTestDescriptor.java:412)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeBeforeAllMethods(ClassBasedTestDescriptor.java:410)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.before(ClassBasedTestDescriptor.java:216)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.before(ClassBasedTestDescriptor.java:85)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:148)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.sql.SQLException: Duplicate foreign key constraint name 'FK_ReservasTipoHabitacion_ReservaTipoHabitacion_FK'
+	at CommonLibs//com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:129)
+	at CommonLibs//com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at Connector(__ds_jdbc_ra)//com.sun.gjc.spi.base.PreparedStatementWrapper.executeUpdate(PreparedStatementWrapper.java:112)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:909)
+	... 121 more
+
+dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+WARNING: 
+Local Exception Stack: 
+Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Habitaciones_Hotel_FK'
+Error Code: 1826
+Call: ALTER TABLE Habitaciones ADD CONSTRAINT FK_Habitaciones_Hotel_FK FOREIGN KEY (Hotel_FK) REFERENCES Hoteles (ID)
+Query: DataModifyQuery(sql="ALTER TABLE Habitaciones ADD CONSTRAINT FK_Habitaciones_Hotel_FK FOREIGN KEY (Hotel_FK) REFERENCES Hoteles (ID)")
+	at org.eclipse.persistence.exceptions.DatabaseException.sqlException(DatabaseException.java:334)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:919)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeNoSelect(DatabaseAccessor.java:981)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.basicExecuteCall(DatabaseAccessor.java:642)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeCall(DatabaseAccessor.java:569)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.basicExecuteCall(AbstractSession.java:2067)
+	at org.eclipse.persistence.sessions.server.ServerSession.executeCall(ServerSession.java:611)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeCall(DatasourceCallQueryMechanism.java:280)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeCall(DatasourceCallQueryMechanism.java:266)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeNoSelectCall(DatasourceCallQueryMechanism.java:323)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeNoSelect(DatasourceCallQueryMechanism.java:294)
+	at org.eclipse.persistence.queries.DataModifyQuery.executeDatabaseQuery(DataModifyQuery.java:88)
+	at org.eclipse.persistence.queries.DatabaseQuery.execute(DatabaseQuery.java:913)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.internalExecuteQuery(AbstractSession.java:3396)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1860)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1842)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1792)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.priviledgedExecuteNonSelectingCall(AbstractSession.java:5143)
+	at org.eclipse.persistence.tools.schemaframework.TableDefinition.createForeignConstraintsOnDatabase(TableDefinition.java:955)
+	at org.eclipse.persistence.tools.schemaframework.SchemaManager.createForeignConstraints(SchemaManager.java:198)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.createConstraints(TableCreator.java:125)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.createConstraints(TableCreator.java:102)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTables(TableCreator.java:573)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTablesAndConstraints(TableCreator.java:439)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTables(TableCreator.java:430)
+	at org.eclipse.persistence.tools.schemaframework.SchemaManager.extendDefaultTables(SchemaManager.java:1199)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryProvider.generateDefaultTables(EntityManagerFactoryProvider.java:122)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDLToDatabase(EntityManagerSetupImpl.java:4762)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDL(EntityManagerSetupImpl.java:4690)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDL(EntityManagerSetupImpl.java:4590)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.deploy(EntityManagerSetupImpl.java:815)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryDelegate.getAbstractSession(EntityManagerFactoryDelegate.java:226)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryDelegate.createEntityManagerImpl(EntityManagerFactoryDelegate.java:340)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryImpl.createEntityManagerImpl(EntityManagerFactoryImpl.java:343)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryImpl.createEntityManager(EntityManagerFactoryImpl.java:306)
+	at org.glassfish.persistence.jpa.JPADeployer$2.visitPUD(JPADeployer.java:470)
+	at org.glassfish.persistence.jpa.JPADeployer$PersistenceUnitDescriptorIterator.iteratePUDs(JPADeployer.java:545)
+	at org.glassfish.persistence.jpa.JPADeployer.iterateInitializedPUsAtApplicationPrepare(JPADeployer.java:521)
+	at org.glassfish.persistence.jpa.JPADeployer.event(JPADeployer.java:206)
+	at org.glassfish.kernel.event.EventsImpl$Listener.event(EventsImpl.java:185)
+	at org.glassfish.kernel.event.EventsImpl.send(EventsImpl.java:142)
+	at com.sun.enterprise.v3.server.ApplicationLifecycle.deploy(ApplicationLifecycle.java:519)
+	at com.sun.enterprise.v3.server.ApplicationLifecycle.deploy(ApplicationLifecycle.java:256)
+	at org.glassfish.deployment.admin.DeployCommand.execute(DeployCommand.java:475)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2$1.run(CommandRunnerImpl.java:549)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2$1.run(CommandRunnerImpl.java:545)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:453)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2.execute(CommandRunnerImpl.java:545)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$3.run(CommandRunnerImpl.java:574)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$3.run(CommandRunnerImpl.java:566)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:453)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl.doCommand(CommandRunnerImpl.java:566)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl.doCommand(CommandRunnerImpl.java:1441)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:187)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:166)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:159)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:49)
+	at com.sun.enterprise.admin.cli.embeddable.DeployerImpl.deploy(DeployerImpl.java:114)
+	at org.glassfish.ejb.embedded.EJBContainerImpl.deploy(EJBContainerImpl.java:119)
+	at org.glassfish.ejb.embedded.EJBContainerProviderImpl.createEJBContainer(EJBContainerProviderImpl.java:125)
+	at jakarta.ejb.embeddable.EJBContainer.createEJBContainer(EJBContainer.java:91)
+	at es.unican.ps.GestionReservasUsuarioIT.initContainer(GestionReservasUsuarioIT.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:766)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptLifecycleMethod(TimeoutExtension.java:128)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptBeforeAllMethod(TimeoutExtension.java:70)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeBeforeAllMethods$14(ClassBasedTestDescriptor.java:412)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeBeforeAllMethods(ClassBasedTestDescriptor.java:410)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.before(ClassBasedTestDescriptor.java:216)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.before(ClassBasedTestDescriptor.java:85)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:148)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Habitaciones_Hotel_FK'
+	at CommonLibs//com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:129)
+	at CommonLibs//com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at Connector(__ds_jdbc_ra)//com.sun.gjc.spi.base.PreparedStatementWrapper.executeUpdate(PreparedStatementWrapper.java:112)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:909)
+	... 121 more
+
+dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+WARNING: 
+Local Exception Stack: 
+Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Reservas_DatosCliente_FK'
+Error Code: 1826
+Call: ALTER TABLE Reservas ADD CONSTRAINT FK_Reservas_DatosCliente_FK FOREIGN KEY (DatosCliente_FK) REFERENCES Clientes (DNI)
+Query: DataModifyQuery(sql="ALTER TABLE Reservas ADD CONSTRAINT FK_Reservas_DatosCliente_FK FOREIGN KEY (DatosCliente_FK) REFERENCES Clientes (DNI)")
+	at org.eclipse.persistence.exceptions.DatabaseException.sqlException(DatabaseException.java:334)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:919)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeNoSelect(DatabaseAccessor.java:981)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.basicExecuteCall(DatabaseAccessor.java:642)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeCall(DatabaseAccessor.java:569)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.basicExecuteCall(AbstractSession.java:2067)
+	at org.eclipse.persistence.sessions.server.ServerSession.executeCall(ServerSession.java:611)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeCall(DatasourceCallQueryMechanism.java:280)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeCall(DatasourceCallQueryMechanism.java:266)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeNoSelectCall(DatasourceCallQueryMechanism.java:323)
+	at org.eclipse.persistence.internal.queries.DatasourceCallQueryMechanism.executeNoSelect(DatasourceCallQueryMechanism.java:294)
+	at org.eclipse.persistence.queries.DataModifyQuery.executeDatabaseQuery(DataModifyQuery.java:88)
+	at org.eclipse.persistence.queries.DatabaseQuery.execute(DatabaseQuery.java:913)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.internalExecuteQuery(AbstractSession.java:3396)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1860)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1842)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.executeQuery(AbstractSession.java:1792)
+	at org.eclipse.persistence.internal.sessions.AbstractSession.priviledgedExecuteNonSelectingCall(AbstractSession.java:5143)
+	at org.eclipse.persistence.tools.schemaframework.TableDefinition.createForeignConstraintsOnDatabase(TableDefinition.java:955)
+	at org.eclipse.persistence.tools.schemaframework.SchemaManager.createForeignConstraints(SchemaManager.java:198)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.createConstraints(TableCreator.java:125)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.createConstraints(TableCreator.java:102)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTables(TableCreator.java:573)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTablesAndConstraints(TableCreator.java:439)
+	at org.eclipse.persistence.tools.schemaframework.TableCreator.extendTables(TableCreator.java:430)
+	at org.eclipse.persistence.tools.schemaframework.SchemaManager.extendDefaultTables(SchemaManager.java:1199)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryProvider.generateDefaultTables(EntityManagerFactoryProvider.java:122)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDLToDatabase(EntityManagerSetupImpl.java:4762)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDL(EntityManagerSetupImpl.java:4690)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.writeDDL(EntityManagerSetupImpl.java:4590)
+	at org.eclipse.persistence.internal.jpa.EntityManagerSetupImpl.deploy(EntityManagerSetupImpl.java:815)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryDelegate.getAbstractSession(EntityManagerFactoryDelegate.java:226)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryDelegate.createEntityManagerImpl(EntityManagerFactoryDelegate.java:340)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryImpl.createEntityManagerImpl(EntityManagerFactoryImpl.java:343)
+	at org.eclipse.persistence.internal.jpa.EntityManagerFactoryImpl.createEntityManager(EntityManagerFactoryImpl.java:306)
+	at org.glassfish.persistence.jpa.JPADeployer$2.visitPUD(JPADeployer.java:470)
+	at org.glassfish.persistence.jpa.JPADeployer$PersistenceUnitDescriptorIterator.iteratePUDs(JPADeployer.java:545)
+	at org.glassfish.persistence.jpa.JPADeployer.iterateInitializedPUsAtApplicationPrepare(JPADeployer.java:521)
+	at org.glassfish.persistence.jpa.JPADeployer.event(JPADeployer.java:206)
+	at org.glassfish.kernel.event.EventsImpl$Listener.event(EventsImpl.java:185)
+	at org.glassfish.kernel.event.EventsImpl.send(EventsImpl.java:142)
+	at com.sun.enterprise.v3.server.ApplicationLifecycle.deploy(ApplicationLifecycle.java:519)
+	at com.sun.enterprise.v3.server.ApplicationLifecycle.deploy(ApplicationLifecycle.java:256)
+	at org.glassfish.deployment.admin.DeployCommand.execute(DeployCommand.java:475)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2$1.run(CommandRunnerImpl.java:549)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2$1.run(CommandRunnerImpl.java:545)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:453)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$2.execute(CommandRunnerImpl.java:545)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$3.run(CommandRunnerImpl.java:574)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl$3.run(CommandRunnerImpl.java:566)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at java.base/javax.security.auth.Subject.doAs(Subject.java:453)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl.doCommand(CommandRunnerImpl.java:566)
+	at com.sun.enterprise.v3.admin.CommandRunnerImpl.doCommand(CommandRunnerImpl.java:1441)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:187)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:166)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:159)
+	at com.sun.enterprise.v3.admin.CommandRunnerExecutionContext.execute(CommandRunnerExecutionContext.java:49)
+	at com.sun.enterprise.admin.cli.embeddable.DeployerImpl.deploy(DeployerImpl.java:114)
+	at org.glassfish.ejb.embedded.EJBContainerImpl.deploy(EJBContainerImpl.java:119)
+	at org.glassfish.ejb.embedded.EJBContainerProviderImpl.createEJBContainer(EJBContainerProviderImpl.java:125)
+	at jakarta.ejb.embeddable.EJBContainer.createEJBContainer(EJBContainer.java:91)
+	at es.unican.ps.GestionReservasUsuarioIT.initContainer(GestionReservasUsuarioIT.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:766)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptLifecycleMethod(TimeoutExtension.java:128)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptBeforeAllMethod(TimeoutExtension.java:70)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeBeforeAllMethods$14(ClassBasedTestDescriptor.java:412)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeBeforeAllMethods(ClassBasedTestDescriptor.java:410)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.before(ClassBasedTestDescriptor.java:216)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.before(ClassBasedTestDescriptor.java:85)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:148)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Reservas_DatosCliente_FK'
+	at CommonLibs//com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:129)
+	at CommonLibs//com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:916)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1061)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1009)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1320)
+	at CommonLibs//com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:994)
+	at Connector(__ds_jdbc_ra)//com.sun.gjc.spi.base.PreparedStatementWrapper.executeUpdate(PreparedStatementWrapper.java:112)
+	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:909)
+	... 121 more
+
+dic 03, 2026 6:11:33 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+INFO: Portable JNDI names for EJB GestionReservasGerente: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasGerente!es.unican.ps.uc_hoteles.buissnes.IGestionReservasGerente, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasGerente]
+dic 03, 2026 6:11:33 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+INFO: Portable JNDI names for EJB GestionReservasUsuario: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasUsuario, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasUsuario!es.unican.ps.uc_hoteles.buissnes.IGestionReservasUsuario]
+dic 03, 2026 6:11:33 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+INFO: Portable JNDI names for EJB GestionHoteles: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionHoteles, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionHoteles!es.unican.ps.uc_hoteles.buissnes.IGestionHoteles]
+dic 03, 2026 6:11:33 P. M. org.jboss.weld.bootstrap.WeldStartup <clinit>
+INFO: WELD-000900: 5.1.6 (Final)
+dic 03, 2026 6:11:34 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+INFO: Portable JNDI names for EJB HotelesDAO: [java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/HotelesDAO, java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/HotelesDAO!es.unican.ps.uc_hoteles.dao.IHotelesDAO]
+dic 03, 2026 6:11:34 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+INFO: Portable JNDI names for EJB ReservasDAO: [java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/ReservasDAO, java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/ReservasDAO!es.unican.ps.uc_hoteles.dao.IReservasDAO]
+dic 03, 2026 6:11:34 P. M. org.glassfish.weld.WeldDeployer enable
+INFO: Enabling Weld for CompositeApplicationInfo[name=ejb-app]
+dic 03, 2026 6:11:34 P. M. org.jboss.weld.event.ExtensionObserverMethodImpl checkRequiredTypeAnnotations
+INFO: WELD-000411: Observer method [BackedAnnotatedMethod] public org.glassfish.jersey.ext.cdi1x.internal.ProcessAllAnnotatedTypes.processAnnotatedType(@Observes ProcessAnnotatedType<?>, BeanManager) receives events for all annotated types. Consider restricting events using @WithAnnotations or a generic type with bounds.
+dic 03, 2026 6:11:36 P. M. org.glassfish.deployment.admin.DeployCommand execute
+INFO: ejb-app was successfully deployed in 9.109 milliseconds.
+]]></system-err>
+  </testcase>
+  <testcase name="testConsultarDisponibilidadSinReservas" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.035"/>
+  <testcase name="testConsultarDisponibilidadFechasInvertidasONulasDevuelveNull" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.034"/>
+  <testcase name="testConsultarDisponibilidadReservaSolapadaDescuentaYAgotaTipo" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.068"/>
+  <testcase name="testConsultarDisponibilidadReservaDeOtroHotelNoAfecta" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.077"/>
+  <testcase name="testConsultarDisponibilidadHotelNoEncontradoDevuelveListaVacia" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.032"/>
+</testsuite>

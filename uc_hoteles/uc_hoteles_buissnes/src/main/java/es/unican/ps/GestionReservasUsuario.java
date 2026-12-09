@@ -118,7 +118,6 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
                 habitacionesDisponibles.add(copia);
             }
         }
-
         return habitacionesDisponibles;
     }
 

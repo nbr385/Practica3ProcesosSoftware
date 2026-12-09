@@ -1,0 +1,37 @@
+-------------------------------------------------------------------------------
+Test set: es.unican.ps.HotelesDAOBuscarHotelTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 2.622 s <<< FAILURE! -- in es.unican.ps.HotelesDAOBuscarHotelTest
+es.unican.ps.HotelesDAOBuscarHotelTest.hotelExistenteDevuelveHotel -- Time elapsed: 0.047 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "jakarta.persistence.EntityManager.find(java.lang.Class, Object)" because "this.em" is null
+	at es.unican.ps.HotelesDAOBuscarHotelTest.hotelExistenteDevuelveHotel(HotelesDAOTest.java:37)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.unican.ps.HotelesDAOBuscarHotelTest.hotelCuandoEntityManagerLanzaExcepcionPropagaPersistenceException -- Time elapsed: 2.506 s <<< ERROR!
+org.mockito.exceptions.misusing.NullInsteadOfMockException: 
+
+Argument passed to when() is null!
+Example of correct stubbing:
+    doThrow(new RuntimeException()).when(mock).someMethod();
+Also, if you use @Mock annotation don't miss openMocks()
+	at es.unican.ps.HotelesDAOBuscarHotelTest.hotelCuandoEntityManagerLanzaExcepcionPropagaPersistenceException(HotelesDAOTest.java:72)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.unican.ps.HotelesDAOBuscarHotelTest.hotelNombreNuloDevuelveNullYNoConsultaEntityManager -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "es.unican.ps.HotelesDAO.hotel(String)" because "this.hotelesDAO" is null
+	at es.unican.ps.HotelesDAOBuscarHotelTest.hotelNombreNuloDevuelveNullYNoConsultaEntityManager(HotelesDAOTest.java:60)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.unican.ps.HotelesDAOBuscarHotelTest.hotelNoExistenteDevuelveNull -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "jakarta.persistence.EntityManager.find(java.lang.Class, Object)" because "this.em" is null
+	at es.unican.ps.HotelesDAOBuscarHotelTest.hotelNoExistenteDevuelveNull(HotelesDAOTest.java:50)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

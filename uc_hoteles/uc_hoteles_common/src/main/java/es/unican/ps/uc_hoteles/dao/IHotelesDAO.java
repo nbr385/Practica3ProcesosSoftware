@@ -5,11 +5,12 @@ import jakarta.ejb.Local;
 
 import java.util.List;
 
-@Local 
+@Local
 public interface IHotelesDAO {
-    public Hotel hotel(String nombre);
     public List<Hotel> hoteles();
     public Hotel crearHotel(Hotel h);
     public boolean eliminaHotel(Hotel h);
     public Hotel actualizaHotel(Hotel h);
+    public Hotel hotelporId(long id);
+    public Hotel hotel(String nombre);
 }
