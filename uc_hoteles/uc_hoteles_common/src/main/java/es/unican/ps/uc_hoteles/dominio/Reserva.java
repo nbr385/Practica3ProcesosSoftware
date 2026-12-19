@@ -43,7 +43,7 @@ public class Reserva implements Serializable {
     @Column(name = "fechaFin", nullable = false)
     private Date fechaSalida;
 
-    @ManyToOne
+    @ManyToOne(cascade = CascadeType.PERSIST)
     @JoinColumn(name = "DatosCliente_FK")
     private DatosCliente cliente;
 

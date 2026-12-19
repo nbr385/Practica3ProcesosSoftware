@@ -12,5 +12,6 @@ public interface IHotelesDAO {
     public boolean eliminaHotel(Hotel h);
     public Hotel actualizaHotel(Hotel h);
     public Hotel hotelporId(long id);
+    public List<Hotel> hotelesPorLocalidad(String localidad);
     public Hotel hotel(String nombre);
 }

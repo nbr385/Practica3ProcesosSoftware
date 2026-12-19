@@ -138,4 +138,60 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
     public void confirmarReserva(Reserva r) {
         reservasDao.creaReserva(r);
     }
+
+    @Override
+    public Reserva anhadirHabitaciones(Reserva r, List<Habitacion> habitacionesSeleccionadas) {
+        if (r == null || r.getHotelReservado() == null || habitacionesSeleccionadas == null) {
+            return null;
+        }
+
+        List<Habitacion> disponibles = consultarDisponibilidad(
+                r.getHotelReservado().getNombre(), r.getFechaEntrada(), r.getFechaSalida());
+        if (disponibles == null) {
+            return null;
+        }
+
+        r.getReservasPorTipo().clear();
+        int totalHabitaciones = 0;
+
+        for (Habitacion sel : habitacionesSeleccionadas) {
+            int cantidad = sel.getDisponibles();
+            if (cantidad <= 0) {
+                continue;
+            }
+
+            // Comprobar si hay suficientes disponibles de ese tipo
+            Habitacion disp = null;
+            for (Habitacion d : disponibles) {
+                if (d.getTipo() == sel.getTipo()) {
+                    disp = d;
+                    break;
+                }
+            }
+            if (disp == null || cantidad > disp.getDisponibles()) {
+                return null;
+            }
+
+            // Enlazar con la entidad Habitacion real del hotel
+            for (Habitacion habReal : r.getHotelReservado().getHabitaciones()) {
+                if (habReal.getTipo() == sel.getTipo()) {
+                    r.addReservaTipoHabitacion(new ReservaTipoHabitacion(cantidad, habReal));
+                    totalHabitaciones += cantidad;
+                    break;
+                }
+            }
+        }
+
+        return totalHabitaciones > 0 ? r : null;
+    }
+
+    @Override
+    public Reserva registrarDatosCliente(Reserva r, DatosCliente cliente, DatosPago datosPago) {
+        if (r == null || cliente == null || datosPago == null) {
+            return null;
+        }
+        r.setCliente(cliente);
+        r.setDatosPago(datosPago);
+        return r;
+    }
 }

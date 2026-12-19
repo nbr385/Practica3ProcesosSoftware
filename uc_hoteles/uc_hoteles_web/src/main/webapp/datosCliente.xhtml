@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+
+<h:head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>UCHoteles - Datos del Cliente</title>
+</h:head>
+
+<h:body>
+    <h1>Datos del Cliente y Pago</h1>
+
+    <p>
+        <strong>Importe total de la reserva: </strong>
+        <h:outputText id="importeTotal" value="#{reservaWebBean.reservaActual.importe}" /> €
+    </p>
+
+    <h:form id="formCliente">
+        <h:messages id="mensajes" style="color:red" />
+
+        <h:panelGrid columns="2">
+            <h:outputLabel value="DNI:" for="dni" />
+            <h:inputText id="dni" value="#{reservaWebBean.cliente.dni}" required="true"
+                         requiredMessage="El DNI es obligatorio" />
+
+            <h:outputLabel value="Nombre:" for="nombre" />
+            <h:inputText id="nombre" value="#{reservaWebBean.cliente.nombre}" required="true"
+                         requiredMessage="El nombre es obligatorio" />
+
+            <h:outputLabel value="Primer apellido:" for="primerApellido" />
+            <h:inputText id="primerApellido" value="#{reservaWebBean.cliente.primerApellido}" required="true"
+                         requiredMessage="El primer apellido es obligatorio" />
+
+            <h:outputLabel value="Segundo apellido:" for="segundoApellido" />
+            <h:inputText id="segundoApellido" value="#{reservaWebBean.cliente.segundoApellido}" />
+
+            <h:outputLabel value="Email:" for="email" />
+            <h:inputText id="email" value="#{reservaWebBean.cliente.email}" required="true"
+                         requiredMessage="El email es obligatorio" />
+
+            <h:outputLabel value="Tipo de tarjeta:" for="tipoTarjeta" />
+            <h:selectOneMenu id="tipoTarjeta" value="#{reservaWebBean.datosPago.tipo}">
+                <f:selectItems value="#{reservaWebBean.tiposTarjeta}" />
+            </h:selectOneMenu>
+
+            <h:outputLabel value="Número de tarjeta:" for="numTarjeta" />
+            <h:inputText id="numTarjeta" value="#{reservaWebBean.datosPago.numTarjeta}" required="true"
+                         requiredMessage="El número de tarjeta es obligatorio" />
+
+            <h:outputLabel value="CVC:" for="cvc" />
+            <h:inputText id="cvc" value="#{reservaWebBean.datosPago.cvc}" required="true"
+                         requiredMessage="El CVC es obligatorio" />
+
+            <h:outputLabel value="Mes caducidad:" for="mesCad" />
+            <h:inputText id="mesCad" value="#{reservaWebBean.datosPago.mesCaducidad}" required="true" />
+
+            <h:outputLabel value="Año caducidad:" for="anhoCad" />
+            <h:inputText id="anhoCad" value="#{reservaWebBean.datosPago.anhoCaducidad}" required="true" />
+        </h:panelGrid>
+
+        <br />
+        <h:commandButton id="btnEnviar" value="Enviar"
+                         action="#{reservaWebBean.confirmarReserva}" />
+    </h:form>
+</h:body>
+</html>

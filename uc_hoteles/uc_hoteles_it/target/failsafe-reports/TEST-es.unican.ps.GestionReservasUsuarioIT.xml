@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-failsafe-plugin/xsd/failsafe-test-report-3.0.xsd" version="3.0" name="es.unican.ps.GestionReservasUsuarioIT" time="35.235" tests="6" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-failsafe-plugin/xsd/failsafe-test-report-3.0.xsd" version="3.0" name="es.unican.ps.GestionReservasUsuarioIT" time="66.608" tests="6" errors="0" skipped="0" failures="0">
   <properties>
     <property name="javax.xml.accessExternalSchema" value="all"/>
     <property name="jdk.tls.rejectClientInitiatedRenegotiation" value="true"/>
@@ -15,7 +15,7 @@
     <property name="org.omg.CORBA.ORBSingletonClass" value="com.sun.corba.ee.impl.orb.ORBSingleton"/>
     <property name="com.sun.aas.domainName" value="domain1"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12.1\bin"/>
-    <property name="sun.java.command" value="C:\Users\necob\AppData\Local\Temp\surefire6004310725941055382\surefirebooter-20261203181100602_3.jar C:\Users\necob\AppData\Local\Temp\surefire6004310725941055382 2026-12-03T18-11-00_359-jvmRun1 surefire-20261203181100602_1tmp surefire_0-20261203181100602_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\necob\AppData\Local\Temp\surefire7037398322525900865\surefirebooter-20261209143952668_3.jar C:\Users\necob\AppData\Local\Temp\surefire7037398322525900865 2026-12-09T14-39-52_279-jvmRun1 surefire-20261209143952668_1tmp surefire_0-20261209143952668_2tmp"/>
     <property name="com.sun.aas.configName" value="server-config"/>
     <property name="jdk.debug" value="release"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
@@ -36,23 +36,23 @@
     <property name="simple.jacc.provider.JACCRoleMapper.class" value="com.sun.enterprise.security.ee.web.integration.GlassfishRoleMapper"/>
     <property name="javax.rmi.CORBA.UtilClass" value="com.sun.corba.ee.impl.javax.rmi.CORBA.Util"/>
     <property name="jdbc.drivers" value="org.apache.derby.jdbc.ClientDriver"/>
-    <property name="javax.net.ssl.trustStore" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/cacerts.p12"/>
+    <property name="javax.net.ssl.trustStore" value="C:\Users\necob\AppData\Local\Temp\gfembed15723245609270267684tmp/config/cacerts.p12"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.12.1+1-LTS-4"/>
     <property name="user.name" value="necob"/>
     <property name="org.glassfish.ejb.embedded.active" value="true"/>
     <property name="felix.fileinstall.poll" value="5000"/>
-    <property name="java.security.policy" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/server.policy"/>
+    <property name="java.security.policy" value="C:\Users\necob\AppData\Local\Temp\gfembed15723245609270267684tmp/config/server.policy"/>
     <property name="com.sun.enterprise.config.config_environment_factory_class" value="com.sun.enterprise.config.serverbeans.AppserverConfigEnvironmentFactory"/>
     <property name="felix.fileinstall.log.level" value="2"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="com.sun.aas.imqLib" value="C:\glassfish7\glassfish\lib\install\applications\jmsra"/>
-    <property name="com.sun.enterprise.jaccprovider.property.repository" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/generated/policy"/>
+    <property name="com.sun.enterprise.jaccprovider.property.repository" value="C:\Users\necob\AppData\Local\Temp\gfembed15723245609270267684tmp/generated/policy"/>
     <property name="localRepository" value="C:\Users\necob\.m2\repository"/>
     <property name="java.io.tmpdir" value="C:\Users\necob\AppData\Local\Temp\"/>
     <property name="java.version" value="21.0.12.1"/>
-    <property name="com.sun.aas.instanceRoot" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp"/>
+    <property name="com.sun.aas.instanceRoot" value="C:\Users\necob\AppData\Local\Temp\gfembed15723245609270267684tmp"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="java.util.logging.config.block" value="true"/>
@@ -65,7 +65,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="felix.fileinstall.dir" value="C:\glassfish7\glassfish/modules/autostart/"/>
     <property name="java.class.path" value="C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it\target\test-classes;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it\target\uc_hoteles_it-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_common\target\uc_hoteles_common-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_dao\target\uc_hoteles_dao-1.0-SNAPSHOT.jar;C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_buissnes\target\uc_hoteles_buissnes-1.0-SNAPSHOT.jar;C:\Users\necob\.m2\repository\org\glassfish\main\extras\glassfish-embedded-all\7.1.1\glassfish-embedded-all-7.1.1.jar;C:\Users\necob\.m2\repository\jakarta\platform\jakarta.jakartaee-api\10.0.0\jakarta.jakartaee-api-10.0.0.jar;C:\Users\necob\.m2\repository\jakarta\jms\jakarta.jms-api\3.1.0\jakarta.jms-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.0\jakarta.activation-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\mail\jakarta.mail-api\2.1.0\jakarta.mail-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\authorization\jakarta.authorization-api\2.1.0\jakarta.authorization-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\batch\jakarta.batch-api\2.1.1\jakarta.batch-api-2.1.1.jar;C:\Users\necob\.m2\repository\jakarta\platform\jakarta.jakartaee-web-api\10.0.0\jakarta.jakartaee-web-api-10.0.0.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jakarta.servlet-api\6.0.0\jakarta.servlet-api-6.0.0.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jsp\jakarta.servlet.jsp-api\3.1.0\jakarta.servlet.jsp-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar;C:\Users\necob\.m2\repository\jakarta\servlet\jsp\jstl\jakarta.servlet.jsp.jstl-api\3.0.0\jakarta.servlet.jsp.jstl-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\faces\jakarta.faces-api\4.0.1\jakarta.faces-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\websocket\jakarta.websocket-api\2.1.0\jakarta.websocket-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\websocket\jakarta.websocket-client-api\2.1.0\jakarta.websocket-client-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\json\jakarta.json-api\2.1.0\jakarta.json-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.0\jakarta.json.bind-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\necob\.m2\repository\jakarta\ejb\jakarta.ejb-api\4.0.1\jakarta.ejb-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\necob\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\necob\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\necob\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.1.0\jakarta.interceptor-api-2.1.0.jar;C:\Users\necob\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.0.1\jakarta.enterprise.cdi-api-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.0.1\jakarta.enterprise.lang-model-4.0.1.jar;C:\Users\necob\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\necob\.m2\repository\jakarta\authentication\jakarta.authentication-api\3.0.0\jakarta.authentication-api-3.0.0.jar;C:\Users\necob\.m2\repository\jakarta\security\enterprise\jakarta.security.enterprise-api\3.0.0\jakarta.security.enterprise-api-3.0.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.0\junit-jupiter-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\necob\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\necob\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\necob\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.0\junit-jupiter-engine-5.11.0.jar;C:\Users\necob\.m2\repository\org\junit\platform\junit-platform-engine\1.11.0\junit-platform-engine-1.11.0.jar;C:\Users\necob\.m2\repository\org\mockito\mockito-core\5.13.0\mockito-core-5.13.0.jar;C:\Users\necob\.m2\repository\net\bytebuddy\byte-buddy\1.15.0\byte-buddy-1.15.0.jar;C:\Users\necob\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.0\byte-buddy-agent-1.15.0.jar;C:\Users\necob\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\necob\.m2\repository\org\projectlombok\lombok\1.18.34\lombok-1.18.34.jar;"/>
-    <property name="com.sun.aas.instanceRootURI" value="file:/C:/Users/necob/AppData/Local/Temp/gfembed6441478100714065218tmp/"/>
+    <property name="com.sun.aas.instanceRootURI" value="file:/C:/Users/necob/AppData/Local/Temp/gfembed15723245609270267684tmp/"/>
     <property name="jakarta.security.jacc.PolicyConfigurationFactory.provider" value="org.glassfish.exousia.modules.locked.SimplePolicyConfigurationFactory"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="org.glassfish.gmbal.no.multipleUpperBoundsException" value="true"/>
@@ -79,7 +79,7 @@
     <property name="sun.cpu.endian" value="little"/>
     <property name="config.parser" value="com.sun.enterprise.security.ee.jmac.ConfigDomainParser"/>
     <property name="user.home" value="C:\Users\necob"/>
-    <property name="org.glassfish.embeddable.configFileURI" value="file:/C:/Users/necob/AppData/Local/Temp/domain2285055499730188424xml"/>
+    <property name="org.glassfish.embeddable.configFileURI" value="file:/C:/Users/necob/AppData/Local/Temp/domain4428991412342475100xml"/>
     <property name="user.language" value="es"/>
     <property name="javax.rmi.CORBA.PortableRemoteObjectClass" value="com.sun.corba.ee.impl.javax.rmi.PortableRemoteObject"/>
     <property name="felix.fileinstall.bundles.new.start" value="true"/>
@@ -89,7 +89,7 @@
     <property name="java.awt.headless" value="true"/>
     <property name="com.ctc.wstx.returnNullForDefaultNamespace" value="true"/>
     <property name="org.omg.CORBA.ORBClass" value="com.sun.corba.ee.impl.orb.ORBImpl"/>
-    <property name="surefire.real.class.path" value="C:\Users\necob\AppData\Local\Temp\surefire6004310725941055382\surefirebooter-20261203181100602_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\necob\AppData\Local\Temp\surefire7037398322525900865\surefirebooter-20261209143952668_3.jar"/>
     <property name="eclipselink.security.usedoprivileged" value="true"/>
     <property name="org.glassfish.embeddable.installRoot" value="C:\glassfish7\glassfish"/>
     <property name="com.sun.aas.instanceName" value="server"/>
@@ -103,8 +103,8 @@
     <property name="felix.fileinstall.bundles.startTransient" value="true"/>
     <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
     <property name="com.sun.aas.javaRoot" value="C:\Program Files\Java\jdk-21.0.12.1"/>
-    <property name="javax.net.ssl.keyStore" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/keystore.p12"/>
-    <property name="java.security.auth.login.config" value="C:\Users\necob\AppData\Local\Temp\gfembed6441478100714065218tmp/config/login.conf"/>
+    <property name="javax.net.ssl.keyStore" value="C:\Users\necob\AppData\Local\Temp\gfembed15723245609270267684tmp/config/keystore.p12"/>
+    <property name="java.security.auth.login.config" value="C:\Users\necob\AppData\Local\Temp\gfembed15723245609270267684tmp/config/login.conf"/>
     <property name="felix.fileinstall.disableConfigSave" value="false"/>
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="user.dir" value="C:\Users\necob\OneDrive\Escritorio\Practica3 Procesos\Practica3ProcesosSoftware\uc_hoteles\uc_hoteles_it"/>
@@ -117,168 +117,168 @@
     <property name="java.vm.version" value="21.0.12.1+1-LTS-4"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testConsultarDisponibilidadReservaFueraDeRangoNoSolapa" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.509">
-    <system-err><![CDATA[dic 03, 2026 6:11:02 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+  <testcase name="testConsultarDisponibilidadReservaFueraDeRangoNoSolapa" classname="es.unican.ps.GestionReservasUsuarioIT" time="2.373">
+    <system-err><![CDATA[dic 09, 2026 2:39:56 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
 INFO: [EJBContainerProviderImpl] Using installation location C:\glassfish7\glassfish
-dic 03, 2026 6:11:02 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
-INFO: [EJBContainerProviderImpl] Using config file location: file:/C:/Users/necob/AppData/Local/Temp/domain2285055499730188424xml
-dic 03, 2026 6:11:02 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+dic 09, 2026 2:39:56 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+INFO: [EJBContainerProviderImpl] Using config file location: file:/C:/Users/necob/AppData/Local/Temp/domain4428991412342475100xml
+dic 09, 2026 2:39:56 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
 INFO: [EJBContainerProviderImpl] Using runtime class: class org.glassfish.main.boot.embedded.EmbeddedGlassFishRuntime
-dic 03, 2026 6:11:13 P. M. com.sun.enterprise.v3.server.CommonClassLoaderServiceImpl findDerbyJars
+dic 09, 2026 2:40:04 P. M. com.sun.enterprise.v3.server.CommonClassLoaderServiceImpl findDerbyJars
 INFO: Cannot find javadb client jar file, derby jdbc driver will not be available by default: DerbyDB home is not set.
-dic 03, 2026 6:11:23 P. M. com.sun.enterprise.v3.server.SystemTasksImpl postConstruct
+dic 09, 2026 2:40:09 P. M. com.sun.enterprise.v3.server.SystemTasksImpl postConstruct
 INFO: Loaded server named: server
-dic 03, 2026 6:11:23 P. M. org.glassfish.security.services.impl.authorization.AuthorizationServiceImpl initialize
+dic 09, 2026 2:40:09 P. M. org.glassfish.security.services.impl.authorization.AuthorizationServiceImpl initialize
 INFO: Authorization Service has successfully initialized.
-dic 03, 2026 6:11:23 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
+dic 09, 2026 2:40:09 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
 INFO: Realm [admin-realm] of classtype [com.sun.enterprise.security.auth.realm.file.FileRealm] successfully created.
-dic 03, 2026 6:11:23 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
+dic 09, 2026 2:40:09 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
 INFO: Realm [file] of classtype [com.sun.enterprise.security.auth.realm.file.FileRealm] successfully created.
-dic 03, 2026 6:11:23 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
+dic 09, 2026 2:40:09 P. M. com.sun.enterprise.security.auth.realm.Realm doInstantiate
 INFO: Realm [certificate] of classtype [com.sun.enterprise.security.auth.realm.certificate.CertificateRealm] successfully created.
-dic 03, 2026 6:11:24 P. M. org.hibernate.validator.internal.util.Version <clinit>
+dic 09, 2026 2:40:12 P. M. org.hibernate.validator.internal.util.Version <clinit>
 INFO: HV000001: Hibernate Validator null
-dic 03, 2026 6:11:24 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
+dic 09, 2026 2:40:15 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
 INFO: Setting system property org.glassfish.embeddable.configFileURI from GlassFish properties, it doesn't match any known property
-dic 03, 2026 6:11:24 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
+dic 09, 2026 2:40:15 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
 INFO: Setting system property org.glassfish.persistence.embedded.weaving.enabled from GlassFish properties, it doesn't match any known property
-dic 03, 2026 6:11:24 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
+dic 09, 2026 2:40:15 P. M. org.glassfish.main.boot.embedded.AutoDisposableGlassFish <init>
 INFO: Setting system property org.glassfish.embeddable.autoDelete from GlassFish properties, it doesn't match any known property
-dic 03, 2026 6:11:25 P. M. com.sun.enterprise.v3.server.AppServerStartup postStartupJob
-INFO: Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc) startup time: Embedded (21.784 ms), startup services (941 ms), total (22.725 ms)
-dic 03, 2026 6:11:25 P. M. com.sun.enterprise.connectors.jms.util.JmsRaUtil upgradeIfNecessary
+dic 09, 2026 2:40:17 P. M. com.sun.enterprise.v3.server.AppServerStartup postStartupJob
+INFO: Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc) startup time: Embedded (18.559 ms), startup services (2.371 ms), total (20.930 ms)
+dic 09, 2026 2:40:19 P. M. com.sun.enterprise.connectors.jms.util.JmsRaUtil upgradeIfNecessary
 INFO: No JMS RA installation RAR found on path C:\glassfish7\glassfish\lib\install\applications\jmsra\imqjmsra.rar. Nothing for upgrade.
-dic 03, 2026 6:11:25 P. M. org.glassfish.admin.mbeanserver.JMXStartupService$JMXConnectorsStarterThread run
+dic 09, 2026 2:40:20 P. M. org.glassfish.admin.mbeanserver.JMXStartupService$JMXConnectorsStarterThread run
 INFO: JMXStartupService has disabled JMXConnector system
-dic 03, 2026 6:11:25 P. M. org.glassfish.admin.mbeanserver.JMXStartupService shutdown
+dic 09, 2026 2:40:21 P. M. org.glassfish.admin.mbeanserver.JMXStartupService shutdown
 INFO: JMXStartupService and JMXConnectors have been shut down.
-dic 03, 2026 6:11:25 P. M. com.sun.enterprise.v3.server.AppServerStartup stop
+dic 09, 2026 2:40:21 P. M. com.sun.enterprise.v3.server.AppServerStartup stop
 INFO: Shutdown procedure finished
-dic 03, 2026 6:11:26 P. M. com.sun.enterprise.v3.server.AppServerStartup postStartupJob
-INFO: Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc) startup time: Embedded (23.207 ms), startup services (23 ms), total (23.230 ms)
-dic 03, 2026 6:11:26 P. M. org.glassfish.admin.mbeanserver.JMXStartupService$JMXConnectorsStarterThread run
+dic 09, 2026 2:40:21 P. M. com.sun.enterprise.v3.server.AppServerStartup postStartupJob
+INFO: Eclipse GlassFish 7.1.1 (commit: 8e05816bdc1d25b10d4274e0beea417d4ad412cc) startup time: Embedded (24.844 ms), startup services (63 ms), total (24.907 ms)
+dic 09, 2026 2:40:21 P. M. org.glassfish.admin.mbeanserver.JMXStartupService$JMXConnectorsStarterThread run
 INFO: JMXStartupService has disabled JMXConnector system
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
+dic 09, 2026 2:40:22 P. M. jakarta.enterprise.system.container.ejb.org.glassfish.ejb.embedded
 INFO: ... skipping entry with a Manifest file with a special attribute: glassfish-embedded-all-7.1.1.jar
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.ejb-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.persistence-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.interceptor-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.resource-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding opentest4j-1.3.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.servlet-api-6.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.enterprise.lang-model-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.annotation-api-2.1.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.jakartaee-api-10.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding junit-jupiter-engine-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding byte-buddy-agent-1.15.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding objenesis-3.3.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding uc_hoteles_dao-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? true isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.batch-api-2.1.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.jakartaee-web-api-10.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.json-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding uc_hoteles_common-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.mail-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.websocket-client-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.inject-api-2.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.authentication-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.ws.rs-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding junit-platform-commons-1.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding lombok-1.18.34.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding junit-platform-engine-1.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding uc_hoteles_it-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.authorization-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.el-api-5.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding apiguardian-api-1.1.2.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding junit-jupiter-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.activation-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.validation-api-3.0.2.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.transaction-api-2.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.security.enterprise-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.servlet.jsp.jstl-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding junit-jupiter-params-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding junit-jupiter-api-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding mockito-core-5.13.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.faces-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding jakarta.websocket-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding test-classes to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+dic 09, 2026 2:40:25 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
 INFO: [DeploymentElement] adding jakarta.enterprise.cdi-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+dic 09, 2026 2:40:25 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding opentest4j-1.3.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:25 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding mockito-core-5.13.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:25 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_common-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:25 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding byte-buddy-agent-1.15.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-platform-engine-1.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.enterprise.lang-model-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding objenesis-3.3.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
 INFO: [DeploymentElement] adding jakarta.jms-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding uc_hoteles_buissnes-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? true isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [DeploymentElement] adding byte-buddy-1.15.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.servlet-api-6.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.authorization-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
 INFO: [DeploymentElement] adding jakarta.servlet.jsp-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.websocket-client-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.inject-api-2.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding lombok-1.18.34.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-platform-commons-1.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_buissnes-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? true isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.mail-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.el-api-5.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.websocket-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.transaction-api-2.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding apiguardian-api-1.1.2.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding byte-buddy-1.15.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
 INFO: [DeploymentElement] adding jakarta.json.bind-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
-INFO: [EJBContainerImpl] Deploying app: C:\Users\necob\AppData\Local\Temp\ejb-app7825040069478786913
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-engine-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.jakartaee-web-api-10.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.batch-api-2.1.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.faces-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.interceptor-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.resource-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-params-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_dao-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? true isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.jakartaee-api-10.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.ws.rs-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.json-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.validation-api-3.0.2.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding junit-jupiter-api-5.11.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.security.enterprise-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding uc_hoteles_it-1.0-SNAPSHOT.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.annotation-api-2.1.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding test-classes to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.activation-api-2.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.authentication-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.ejb-api-4.0.1.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.servlet.jsp.jstl-api-3.0.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [DeploymentElement] adding jakarta.persistence-api-3.1.0.jar to exploded ear  isEJBModule? false isWebApp? false
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+INFO: [EJBContainerImpl] Deploying app: C:\Users\necob\AppData\Local\Temp\ejb-app14435134360288028102
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
 INFO: [EJBContainerImpl] GlassFish status: STARTED
-dic 03, 2026 6:11:27 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
+dic 09, 2026 2:40:26 P. M. jakarta.enterprise.system.container.ejb.com.sun.ejb.containers
 INFO: [EJBContainerImpl] Deploying as a File
-dic 03, 2026 6:11:30 P. M. org.glassfish.enterprise.iiop.api.GlassFishORBHelper postConstruct
+dic 09, 2026 2:40:41 P. M. org.glassfish.enterprise.iiop.api.GlassFishORBHelper postConstruct
 INFO: GlassFishORBLocator created.
-dic 03, 2026 6:11:30 P. M. com.sun.enterprise.security.SecurityLifecycle <init>
+dic 09, 2026 2:40:42 P. M. com.sun.enterprise.security.SecurityLifecycle <init>
 INFO: Java security manager is disabled.
-dic 03, 2026 6:11:30 P. M. com.sun.enterprise.security.SecurityLifecycle onInitialization
+dic 09, 2026 2:40:42 P. M. com.sun.enterprise.security.SecurityLifecycle onInitialization
 INFO: Entering Security Startup Service.
-dic 03, 2026 6:11:30 P. M. com.sun.enterprise.security.PolicyLoader loadPolicy
+dic 09, 2026 2:40:42 P. M. com.sun.enterprise.security.PolicyLoader loadPolicy
 INFO: Loading policy provider org.glassfish.exousia.modules.locked.SimplePolicyProvider.
-dic 03, 2026 6:11:31 P. M. com.sun.enterprise.security.SecurityLifecycle onInitialization
+dic 09, 2026 2:40:42 P. M. com.sun.enterprise.security.SecurityLifecycle onInitialization
 INFO: Security Service(s) started successfully.
-dic 03, 2026 6:11:31 P. M. jakarta.enterprise.resource.resourceadapter.com.sun.enterprise.connectors.service
+dic 09, 2026 2:40:43 P. M. jakarta.enterprise.resource.resourceadapter.com.sun.enterprise.connectors.service
 INFO: Probably the pool PoolInfo[jndiName=UCHotelesPool, applicationName=null, moduleName=null] is not yet initialized (lazy-loading), trying to check ...
-dic 03, 2026 6:11:31 P. M. jakarta.enterprise.resource.resourceadapter.com.sun.enterprise.resource.pool
+dic 09, 2026 2:40:44 P. M. jakarta.enterprise.resource.resourceadapter.com.sun.enterprise.resource.pool
 INFO: Created connection pool and added it to PoolManager: Pool [PoolInfo[jndiName=UCHotelesPool, applicationName=null, moduleName=null]] PoolSize=0  FreeResources=0  QueueSize=0 matching=off validation=off
-dic 03, 2026 6:11:32 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+dic 09, 2026 2:40:46 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app14435134360288028102/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
 INFO: EclipseLink, version: Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce
-dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles.server
+dic 09, 2026 2:40:47 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app14435134360288028102/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles.server
 WARNING: Failed to find MBean Server: null or empty List returned from MBeanServerFactory.findMBeanServer(null)
-dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+dic 09, 2026 2:40:50 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app14435134360288028102/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
 WARNING: 
 Local Exception Stack: 
 Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce): org.eclipse.persistence.exceptions.DatabaseException
@@ -421,7 +421,7 @@ Caused by: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Rese
 	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:909)
 	... 121 more
 
-dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+dic 09, 2026 2:40:50 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app14435134360288028102/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
 WARNING: 
 Local Exception Stack: 
 Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce): org.eclipse.persistence.exceptions.DatabaseException
@@ -564,7 +564,7 @@ Caused by: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Habi
 	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:909)
 	... 121 more
 
-dic 03, 2026 6:11:33 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app7825040069478786913/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
+dic 09, 2026 2:40:50 P. M. org.eclipse.persistence.session./file:/C:/Users/necob/AppData/Local/Temp/ejb-app14435134360288028102/lib/uc_hoteles_common-1.0-SNAPSHOT.jar_UCHoteles
 WARNING: 
 Local Exception Stack: 
 Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.9.v202601021151-061974965b9a70b72fdcb96dae36a4d6ef5df9ce): org.eclipse.persistence.exceptions.DatabaseException
@@ -707,29 +707,29 @@ Caused by: java.sql.SQLException: Duplicate foreign key constraint name 'FK_Rese
 	at org.eclipse.persistence.internal.databaseaccess.DatabaseAccessor.executeDirectNoSelect(DatabaseAccessor.java:909)
 	... 121 more
 
-dic 03, 2026 6:11:33 P. M. com.sun.ejb.containers.BaseContainer initializeHome
-INFO: Portable JNDI names for EJB GestionReservasGerente: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasGerente!es.unican.ps.uc_hoteles.buissnes.IGestionReservasGerente, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasGerente]
-dic 03, 2026 6:11:33 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+dic 09, 2026 2:40:51 P. M. com.sun.ejb.containers.BaseContainer initializeHome
 INFO: Portable JNDI names for EJB GestionReservasUsuario: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasUsuario, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasUsuario!es.unican.ps.uc_hoteles.buissnes.IGestionReservasUsuario]
-dic 03, 2026 6:11:33 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+dic 09, 2026 2:40:51 P. M. com.sun.ejb.containers.BaseContainer initializeHome
 INFO: Portable JNDI names for EJB GestionHoteles: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionHoteles, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionHoteles!es.unican.ps.uc_hoteles.buissnes.IGestionHoteles]
-dic 03, 2026 6:11:33 P. M. org.jboss.weld.bootstrap.WeldStartup <clinit>
+dic 09, 2026 2:40:51 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+INFO: Portable JNDI names for EJB GestionReservasGerente: [java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasGerente!es.unican.ps.uc_hoteles.buissnes.IGestionReservasGerente, java:global/ejb-app/uc_hoteles_buissnes-1_0-SNAPSHOT/GestionReservasGerente]
+dic 09, 2026 2:40:51 P. M. org.jboss.weld.bootstrap.WeldStartup <clinit>
 INFO: WELD-000900: 5.1.6 (Final)
-dic 03, 2026 6:11:34 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+dic 09, 2026 2:40:52 P. M. com.sun.ejb.containers.BaseContainer initializeHome
 INFO: Portable JNDI names for EJB HotelesDAO: [java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/HotelesDAO, java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/HotelesDAO!es.unican.ps.uc_hoteles.dao.IHotelesDAO]
-dic 03, 2026 6:11:34 P. M. com.sun.ejb.containers.BaseContainer initializeHome
+dic 09, 2026 2:40:52 P. M. com.sun.ejb.containers.BaseContainer initializeHome
 INFO: Portable JNDI names for EJB ReservasDAO: [java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/ReservasDAO, java:global/ejb-app/uc_hoteles_dao-1_0-SNAPSHOT/ReservasDAO!es.unican.ps.uc_hoteles.dao.IReservasDAO]
-dic 03, 2026 6:11:34 P. M. org.glassfish.weld.WeldDeployer enable
+dic 09, 2026 2:40:52 P. M. org.glassfish.weld.WeldDeployer enable
 INFO: Enabling Weld for CompositeApplicationInfo[name=ejb-app]
-dic 03, 2026 6:11:34 P. M. org.jboss.weld.event.ExtensionObserverMethodImpl checkRequiredTypeAnnotations
+dic 09, 2026 2:40:54 P. M. org.jboss.weld.event.ExtensionObserverMethodImpl checkRequiredTypeAnnotations
 INFO: WELD-000411: Observer method [BackedAnnotatedMethod] public org.glassfish.jersey.ext.cdi1x.internal.ProcessAllAnnotatedTypes.processAnnotatedType(@Observes ProcessAnnotatedType<?>, BeanManager) receives events for all annotated types. Consider restricting events using @WithAnnotations or a generic type with bounds.
-dic 03, 2026 6:11:36 P. M. org.glassfish.deployment.admin.DeployCommand execute
-INFO: ejb-app was successfully deployed in 9.109 milliseconds.
+dic 09, 2026 2:40:58 P. M. org.glassfish.deployment.admin.DeployCommand execute
+INFO: ejb-app was successfully deployed in 31.091 milliseconds.
 ]]></system-err>
   </testcase>
-  <testcase name="testConsultarDisponibilidadSinReservas" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.035"/>
-  <testcase name="testConsultarDisponibilidadFechasInvertidasONulasDevuelveNull" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.034"/>
-  <testcase name="testConsultarDisponibilidadReservaSolapadaDescuentaYAgotaTipo" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.068"/>
-  <testcase name="testConsultarDisponibilidadReservaDeOtroHotelNoAfecta" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.077"/>
-  <testcase name="testConsultarDisponibilidadHotelNoEncontradoDevuelveListaVacia" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.032"/>
+  <testcase name="testConsultarDisponibilidadSinReservas" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.072"/>
+  <testcase name="testConsultarDisponibilidadFechasInvertidasONulasDevuelveNull" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.07"/>
+  <testcase name="testConsultarDisponibilidadReservaSolapadaDescuentaYAgotaTipo" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.118"/>
+  <testcase name="testConsultarDisponibilidadReservaDeOtroHotelNoAfecta" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.161"/>
+  <testcase name="testConsultarDisponibilidadHotelNoEncontradoDevuelveListaVacia" classname="es.unican.ps.GestionReservasUsuarioIT" time="0.144"/>
 </testsuite>

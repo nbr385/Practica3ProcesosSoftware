@@ -75,4 +75,13 @@ public class HotelesDAO implements IHotelesDAO {
         }
         return em.merge(h);
     }
+
+    @Override
+    public List<Hotel> hotelesPorLocalidad(String localidad) {
+        return em.createQuery(
+                "SELECT h FROM Hotel h WHERE LOWER(h.localidad) = LOWER(:localidad)",
+                Hotel.class)
+                .setParameter("localidad", localidad)
+                .getResultList();
+    }
 }

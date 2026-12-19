@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+
+<h:head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>UCHoteles - Reserva Confirmada</title>
+</h:head>
+
+<h:body>
+    <h1>Reserva Confirmada</h1>
+
+    <h:form id="formConfirmacion">
+        <h:panelGrid columns="2">
+            <h:outputLabel value="Identificador de reserva:" />
+            <h:outputText id="idReserva" value="#{reservaWebBean.reservaActual.id}" />
+
+            <h:outputLabel value="Hotel:" />
+            <h:outputText id="hotelConfirmado" value="#{reservaWebBean.reservaActual.hotelReservado.nombre}" />
+
+            <h:outputLabel value="Cliente:" />
+            <h:outputText id="clienteConfirmado"
+                          value="#{reservaWebBean.reservaActual.cliente.nombre} #{reservaWebBean.reservaActual.cliente.primerApellido}" />
+
+            <h:outputLabel value="Importe total (€):" />
+            <h:outputText id="importeConfirmado" value="#{reservaWebBean.reservaActual.importe}" />
+        </h:panelGrid>
+
+        <br />
+        <h:commandButton id="btnNuevaReserva" value="Realizar otra reserva"
+                         action="#{reservaWebBean.nuevaReserva}" />
+    </h:form>
+</h:body>
+</html>

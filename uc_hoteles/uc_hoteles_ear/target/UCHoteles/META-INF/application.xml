@@ -5,6 +5,12 @@
     <ejb>UCHotelesBusiness.jar</ejb>
   </module>
   <module>
+    <web>
+      <web-uri>uc_hoteles_web.war</web-uri>
+      <context-root>/uc_hoteles_web</context-root>
+    </web>
+  </module>
+  <module>
     <ejb>UCHotelesDAO.jar</ejb>
   </module>
   <library-directory>lib</library-directory>

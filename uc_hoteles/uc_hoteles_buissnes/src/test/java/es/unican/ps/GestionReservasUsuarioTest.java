@@ -176,7 +176,7 @@ public class GestionReservasUsuarioTest {
         assertEquals(1, disponibles.get(1).getDisponibles());
     }
 
-    @Test
+    @Test //Este test ahora con la capa de presentacion que ya nos asegura datos validos no seria necesario
     void testConsultarDisponibilidadFechasInvertidasONulasDevuelveNull() {
         Date entrada = aDate(2026, 7, 15);
         Date salida = aDate(2026, 7, 10);

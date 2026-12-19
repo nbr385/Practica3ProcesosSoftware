@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+<h:head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Central de Reservas</title>
+</h:head>
+<h:body>
+    <h1 style="color:blue;">Central de Reservas</h1>
+
+    <h:form id="formInicio">
+        <h:panelGrid columns="2">
+            <h:outputLabel value="Nombre del Hotel:" for="nombreHotel" />
+            <h:inputText id="nombreHotel" value="#{reservaWebBean.nombreHotel}" />
+
+            <h:outputLabel value="Localidad:" for="localidad" />
+            <h:inputText id="localidad" value="#{reservaWebBean.localidadBusqueda}" />
+        </h:panelGrid>
+
+        <br />
+        <h:commandButton id="btnBuscar" value="Buscar"
+                         action="#{reservaWebBean.buscarHoteles}" />
+        <h:messages style="color:red;" />
+    </h:form>
+
+    <hr />
+    <h3 style="color:green;">Procesos de la Ingeniería Software</h3>
+</h:body>
+</html>
