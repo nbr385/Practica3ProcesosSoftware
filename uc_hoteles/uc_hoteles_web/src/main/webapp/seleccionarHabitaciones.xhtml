@@ -1,47 +1,49 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml"
       xmlns:h="jakarta.faces.html"
       xmlns:f="jakarta.faces.core">
-
 <h:head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <title>UCHoteles - Seleccionar Habitaciones</title>
 </h:head>
-
 <h:body>
-    <h1>Habitaciones disponibles en #{reservaWebBean.nombreHotel}</h1>
+    <h1>Disponibilidad para #{reservaWebBean.nombreHotel}</h1>
+    <p>
+        Entrada:
+        <h:outputText value="#{reservaWebBean.fechaEntrada}">
+            <f:convertDateTime pattern="dd/MM/yyyy" />
+        </h:outputText>
+        | Salida:
+        <h:outputText value="#{reservaWebBean.fechaSalida}">
+            <f:convertDateTime pattern="dd/MM/yyyy" />
+        </h:outputText>
+    </p>
 
-    <h:form id="formHabitaciones">
-        <h:messages id="mensajes" style="color:red" />
+    <h:messages globalOnly="true" style="color:red;" />
 
-        <h:dataTable id="tablaHabitaciones" value="#{reservaWebBean.lineasDisponibilidad}" var="linea" border="1">
+    <h:form>
+        <h:dataTable value="#{reservaWebBean.habitacionesDisponibles}" var="hab" border="1" cellpadding="5">
             <h:column>
-                <f:facet name="header">Tipo de habitación</f:facet>
-                <h:outputText value="#{linea.habitacion.tipo}" />
+                <f:facet name="header">Tipo de Habitación</f:facet>
+                #{hab.tipo}
             </h:column>
-
+            <h:column>
+                <f:facet name="header">Precio / Noche</f:facet>
+                <h:outputText value="#{hab.precioPorNoche}">
+                    <f:convertNumber type="currency" currencySymbol="€" />
+                </h:outputText>
+            </h:column>
             <h:column>
                 <f:facet name="header">Disponibles</f:facet>
-                <h:outputText value="#{linea.habitacion.disponibles}" />
+                #{hab.disponibles}
             </h:column>
-
             <h:column>
-                <f:facet name="header">Precio / noche (€)</f:facet>
-                <h:outputText value="#{linea.habitacion.precioPorNoche}" />
-            </h:column>
-
-            <h:column>
-                <f:facet name="header">Unidades a reservar</f:facet>
-                <h:inputText id="cantidad" value="#{linea.cantidadSeleccionada}" size="5" />
+                <f:facet name="header">Cantidad a reservar</f:facet>
+                <h:inputText value="#{reservaWebBean.cantidadesSeleccionadas[hab.tipo]}" converter="jakarta.faces.Integer" size="5" />
             </h:column>
         </h:dataTable>
-
         <br />
-        <h:commandButton id="btnReservar" value="Reservar"
-                         action="#{reservaWebBean.seleccionarHabitaciones}" />
-        <h:button id="btnVolverBusqueda" value="Volver" outcome="buscarDisponibilidad.xhtml" />
+        <h:commandButton value="Continuar" action="#{reservaWebBean.seleccionarHabitaciones}" />
+        <h:commandButton value="Volver" action="listaHoteles" immediate="true" />
     </h:form>
 </h:body>
 </html>

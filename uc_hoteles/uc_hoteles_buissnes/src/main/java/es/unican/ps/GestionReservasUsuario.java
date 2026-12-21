@@ -1,6 +1,7 @@
 package es.unican.ps;
 
 import jakarta.ejb.Stateless;
+import jakarta.annotation.security.DeclareRoles;
 import jakarta.ejb.EJB;
 import es.unican.ps.uc_hoteles.buissnes.IGestionReservasUsuario;
 import es.unican.ps.uc_hoteles.dominio.*;
@@ -11,6 +12,7 @@ import java.util.List;
 import java.util.ArrayList;
 
 @Stateless
+@DeclareRoles({"GERENTE", "CLIENTE"})
 public class GestionReservasUsuario implements IGestionReservasUsuario {
 
     @EJB
@@ -27,12 +29,18 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
     //Constructor vacio para la inyecion de dependencias
     public GestionReservasUsuario() {}
 
+    /**
+     * @see IGestionReservasUsuario#realizaReserva(Reserva)
+     */
     @Override
     public Reserva realizaReserva(Reserva r) {
         // Lógica para registrar y persistir la reserva completa
         return reservasDao.creaReserva(r);
     }
 
+    /**
+     * @see IGestionReservasUsuario#cancelarReserva(int)
+     */
     @Override
     public boolean cancelarReserva(int id) {
         Reserva r = reservasDao.reserva(id);
@@ -42,6 +50,9 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
         return false;
     }
 
+    /**
+     * @see IGestionReservasUsuario#consultarReserva(int, String)
+     */
     @Override
     public Reserva consultarReserva(int id, String dni) {
         Reserva r = reservasDao.reserva(id);
@@ -52,11 +63,17 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
         return null;
     }
 
+    /**
+     * @see IGestionReservasUsuario#buscarHotelPorNombre(String)
+     */
     @Override
     public Hotel buscarHotelPorNombre(String nombre) {
         return hotelesDao.hotel(nombre);
     }
 
+    /**
+     * @see IGestionReservasUsuario#buscarHotelPorLocalidad(String)
+     */
     @Override
     public List<Hotel> buscarHotelPorLocalidad(String localidad) {
         List<Hotel> hoteles = hotelesDao.hoteles();
@@ -69,6 +86,9 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
         return res;
     }
 
+    /**
+     * @see IGestionReservasUsuario#consultarDisponibilidad(String, Date, Date)
+     */
     @Override
     public List<Habitacion> consultarDisponibilidad(String nombreHotel, Date fechaEntrada, Date fechaSalida) {
         if (fechaEntrada == null || fechaSalida == null || !fechaSalida.after(fechaEntrada)) {
@@ -121,6 +141,9 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
         return habitacionesDisponibles;
     }
 
+    /**
+     * @see IGestionReservasUsuario#iniciarReserva(String, Date, Date)
+     */
     @Override
     public Reserva iniciarReserva(String nombreHotel, Date fechaEntrada, Date fechaSalida) {
         Hotel h = hotelesDao.hotel(nombreHotel);
@@ -134,20 +157,12 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
         return null;
     }
 
-    @Override
-    public void confirmarReserva(Reserva r) {
-        reservasDao.creaReserva(r);
-    }
-
+    /**
+     * @see IGestionReservasUsuario#anhadirHabitaciones(Reserva, List)
+     */
     @Override
     public Reserva anhadirHabitaciones(Reserva r, List<Habitacion> habitacionesSeleccionadas) {
         if (r == null || r.getHotelReservado() == null || habitacionesSeleccionadas == null) {
-            return null;
-        }
-
-        List<Habitacion> disponibles = consultarDisponibilidad(
-                r.getHotelReservado().getNombre(), r.getFechaEntrada(), r.getFechaSalida());
-        if (disponibles == null) {
             return null;
         }
 
@@ -160,19 +175,6 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
                 continue;
             }
 
-            // Comprobar si hay suficientes disponibles de ese tipo
-            Habitacion disp = null;
-            for (Habitacion d : disponibles) {
-                if (d.getTipo() == sel.getTipo()) {
-                    disp = d;
-                    break;
-                }
-            }
-            if (disp == null || cantidad > disp.getDisponibles()) {
-                return null;
-            }
-
-            // Enlazar con la entidad Habitacion real del hotel
             for (Habitacion habReal : r.getHotelReservado().getHabitaciones()) {
                 if (habReal.getTipo() == sel.getTipo()) {
                     r.addReservaTipoHabitacion(new ReservaTipoHabitacion(cantidad, habReal));
@@ -185,6 +187,9 @@ public class GestionReservasUsuario implements IGestionReservasUsuario {
         return totalHabitaciones > 0 ? r : null;
     }
 
+    /**
+     * @see IGestionReservasUsuario#registrarDatosCliente(Reserva, DatosCliente, DatosPago)
+     */
     @Override
     public Reserva registrarDatosCliente(Reserva r, DatosCliente cliente, DatosPago datosPago) {
         if (r == null || cliente == null || datosPago == null) {

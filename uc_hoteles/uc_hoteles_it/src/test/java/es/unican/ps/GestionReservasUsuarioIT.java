@@ -76,15 +76,11 @@ public class GestionReservasUsuarioIT {
     void setUp() {
         limpiarDatosPrueba();
 
-        // 1. Persistir primero el hotel sin habitaciones (evita error por falta de cascade = PERSIST)
-        Hotel hSardinero = new Hotel();
-        hSardinero.setNombre("Hotel IT Sardinero");
-        hSardinero.setDireccion("Av. Reina Victoria 10");
-        hSardinero.setLocalidad("Santander");
-        hSardinero.setEstrellas(Categoria.FOUR_STARS);
+        // 1. Persistir primero el hotel
+        Hotel hSardinero = new Hotel("Hotel IT Sardinero", "Av. Reina Victoria 10", "Santander", Categoria.FOUR_STARS);
         hSardinero = hotelesDao.crearHotel(hSardinero);
 
-        // 2. Añadir habitaciones y actualizar mediante merge
+        // 2. Añadir habitaciones y actualizar
         Habitacion doble = new Habitacion();
         doble.setTipo(TipoHabitacion.DOBLE);
         doble.setPrecioPorNoche(85.0f);
@@ -120,7 +116,7 @@ public class GestionReservasUsuarioIT {
             }
         }
 
-        // 2. Borrar los hoteles de prueba recorriendo la lista (porque el @Id de Hotel es long, no String)
+        // 2. Borrar los hoteles de prueba recorriendo la lista
         List<Hotel> todosHoteles = hotelesDao.hoteles();
         if (todosHoteles != null) {
             for (Hotel h : todosHoteles) {

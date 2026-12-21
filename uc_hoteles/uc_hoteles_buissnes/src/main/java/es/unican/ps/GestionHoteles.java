@@ -1,6 +1,8 @@
 package es.unican.ps;
 
 import jakarta.ejb.Stateless;
+import jakarta.annotation.security.DeclareRoles;
+import jakarta.annotation.security.RolesAllowed;
 import jakarta.ejb.EJB;
 import es.unican.ps.uc_hoteles.dominio.Hotel;
 import es.unican.ps.uc_hoteles.dominio.TipoHabitacion;
@@ -10,11 +12,16 @@ import es.unican.ps.uc_hoteles.dao.IHotelesDAO;
 
 
 @Stateless
+@DeclareRoles("GERENTE")
+@RolesAllowed("GERENTE")
 public class GestionHoteles implements IGestionHoteles {
 
     @EJB
     private IHotelesDAO hotelesDao;
 
+    /**
+     * @see IGestionHoteles#anhadirHabitacion(Habitacion, Hotel)
+     */
     @Override
     public boolean anhadirHabitacion(Habitacion habitacion, Hotel hotel) {
         Hotel h = consultarHotel(hotel.getNombre());
@@ -27,6 +34,9 @@ public class GestionHoteles implements IGestionHoteles {
         return false;
     }
 
+    /**
+     * @see IGestionHoteles#modificarHabitacion(Habitacion, Hotel)
+     */
     @Override
     public Habitacion modificarHabitacion(Habitacion habitacion, Hotel hotel) {
         // Lógica para actualizar los datos de una habitación existente
@@ -44,6 +54,9 @@ public class GestionHoteles implements IGestionHoteles {
         return null;
     }
 
+    /**
+     * @see IGestionHoteles#eliminarHabitacion(TipoHabitacion, Hotel)
+     */
     @Override
     public boolean eliminarHabitacion(TipoHabitacion tipo, Hotel hotel) {
         Hotel h = hotelesDao.hotel(hotel.getNombre());
@@ -57,6 +70,9 @@ public class GestionHoteles implements IGestionHoteles {
         return false;
     }
 
+    /**
+     * @see IGestionHoteles#consultarHotel(String)
+     */
     @Override
     public Hotel consultarHotel(String nombre) {
         return hotelesDao.hotel(nombre);

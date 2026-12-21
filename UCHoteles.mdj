@@ -22217,7 +22217,24 @@
 													"top": 186,
 													"width": 575.5673828125,
 													"height": 13,
-													"text": "+confirmarReserva(r: Reserva)",
+													"text": "+anhadirHabitaciones(r: Reserva, habitacionesSeleccionadas: Habitaciones[*]): Reserva",
+													"horizontalAlignment": 0
+												},
+												{
+													"_type": "UMLOperationView",
+													"_id": "AAAAAAGimZIKYpRX5rI=",
+													"_parent": {
+														"$ref": "AAAAAAGhHDGNxQ1i2z4="
+													},
+													"model": {
+														"$ref": "AAAAAAGimZIKVpRUWzM="
+													},
+													"font": "Arial;13;0",
+													"left": -179,
+													"top": 201,
+													"width": 575.5673828125,
+													"height": 13,
+													"text": "+registrarDatosCliente(r: Reserva, cliente: DatosCliente, datosPago: DatosPago): Reserva",
 													"horizontalAlignment": 0
 												}
 											],
@@ -22226,7 +22243,7 @@
 											"left": -184,
 											"top": 76,
 											"width": 585.5673828125,
-											"height": 128
+											"height": 143
 										},
 										{
 											"_type": "UMLReceptionCompartmentView",
@@ -23436,7 +23453,7 @@
 													"font": "Arial;13;0",
 													"left": -107,
 													"top": 1,
-													"width": 180.27978515625,
+													"width": 276.40869140625,
 													"height": 13,
 													"text": "+hotel(nombre: String): Hotel",
 													"horizontalAlignment": 0
@@ -23453,7 +23470,7 @@
 													"font": "Arial;13;0",
 													"left": -107,
 													"top": 16,
-													"width": 180.27978515625,
+													"width": 276.40869140625,
 													"height": 13,
 													"text": "+hoteles(): Hotel[*]",
 													"horizontalAlignment": 0
@@ -23470,7 +23487,7 @@
 													"font": "Arial;13;0",
 													"left": -107,
 													"top": 31,
-													"width": 180.27978515625,
+													"width": 276.40869140625,
 													"height": 13,
 													"text": "+crearHotel(h: Hotel): Hotel",
 													"horizontalAlignment": 0
@@ -23487,7 +23504,7 @@
 													"font": "Arial;13;0",
 													"left": -107,
 													"top": 46,
-													"width": 180.27978515625,
+													"width": 276.40869140625,
 													"height": 13,
 													"text": "+eliminaHotel(h: Hotel): bool",
 													"horizontalAlignment": 0
@@ -23504,9 +23521,43 @@
 													"font": "Arial;13;0",
 													"left": -107,
 													"top": 61,
-													"width": 180.27978515625,
+													"width": 276.40869140625,
 													"height": 13,
 													"text": "+actualizaHotel(h: Hotel): Hotel",
+													"horizontalAlignment": 0
+												},
+												{
+													"_type": "UMLOperationView",
+													"_id": "AAAAAAGimZQkIJRpUfE=",
+													"_parent": {
+														"$ref": "AAAAAAGhHDqwjg7KBXg="
+													},
+													"model": {
+														"$ref": "AAAAAAGimZQkEpRmo1Q="
+													},
+													"font": "Arial;13;0",
+													"left": -107,
+													"top": 76,
+													"width": 276.40869140625,
+													"height": 13,
+													"text": "+hotelPorId(id: int): Hotel",
+													"horizontalAlignment": 0
+												},
+												{
+													"_type": "UMLOperationView",
+													"_id": "AAAAAAGimZUC6pR3P+8=",
+													"_parent": {
+														"$ref": "AAAAAAGhHDqwjg7KBXg="
+													},
+													"model": {
+														"$ref": "AAAAAAGimZUC35R0kEc="
+													},
+													"font": "Arial;13;0",
+													"left": -107,
+													"top": 91,
+													"width": 276.40869140625,
+													"height": 13,
+													"text": "+hotelesPorLocalidad(localidad: String): Hotel[*]",
 													"horizontalAlignment": 0
 												}
 											],
@@ -23514,8 +23565,8 @@
 											"font": "Arial;13;0",
 											"left": -112,
 											"top": -4,
-											"width": 190.27978515625,
-											"height": 83
+											"width": 286.40869140625,
+											"height": 113
 										},
 										{
 											"_type": "UMLReceptionCompartmentView",
@@ -24566,7 +24617,24 @@
 													"top": 460,
 													"width": 576.5673828125,
 													"height": 13,
-													"text": "+confirmarReserva(r: Reserva)",
+													"text": "+anhadirHabitaciones(r: Reserva, habitacionesSeleccionadas: Habitaciones[*]): Reserva",
+													"horizontalAlignment": 0
+												},
+												{
+													"_type": "UMLOperationView",
+													"_id": "AAAAAAGimZIKaJRacsg=",
+													"_parent": {
+														"$ref": "AAAAAAGhHDzFLA+aojE="
+													},
+													"model": {
+														"$ref": "AAAAAAGimZIKVpRUWzM="
+													},
+													"font": "Arial;13;0",
+													"left": 45,
+													"top": 475,
+													"width": 576.5673828125,
+													"height": 13,
+													"text": "+registrarDatosCliente(r: Reserva, cliente: DatosCliente, datosPago: DatosPago): Reserva",
 													"horizontalAlignment": 0
 												}
 											],
@@ -24574,7 +24642,7 @@
 											"left": 40,
 											"top": 350,
 											"width": 586.5673828125,
-											"height": 128
+											"height": 143
 										},
 										{
 											"_type": "UMLReceptionCompartmentView",
@@ -24614,7 +24682,7 @@
 									"left": 40,
 									"top": 312,
 									"width": 585.5673828125,
-									"height": 166,
+									"height": 181,
 									"nameCompartment": {
 										"$ref": "AAAAAAGhHDzFKw+U5zU="
 									},
@@ -24927,7 +24995,7 @@
 													"font": "Arial;13;0",
 													"left": 909,
 													"top": 317,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "«interface»"
 												},
@@ -24940,7 +25008,7 @@
 													"font": "Arial;13;1",
 													"left": 909,
 													"top": 332,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "IHotelesDAO"
 												},
@@ -24975,7 +25043,7 @@
 											"font": "Arial;13;0",
 											"left": 904,
 											"top": 312,
-											"width": 191.27978515625,
+											"width": 287.40869140625,
 											"height": 38,
 											"stereotypeLabel": {
 												"$ref": "AAAAAAGhHEhu7xHjwuQ="
@@ -25028,7 +25096,7 @@
 													"font": "Arial;13;0",
 													"left": 909,
 													"top": 355,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "+hotel(nombre: String): Hotel",
 													"horizontalAlignment": 0
@@ -25045,7 +25113,7 @@
 													"font": "Arial;13;0",
 													"left": 909,
 													"top": 370,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "+hoteles(): Hotel[*]",
 													"horizontalAlignment": 0
@@ -25062,7 +25130,7 @@
 													"font": "Arial;13;0",
 													"left": 909,
 													"top": 385,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "+crearHotel(h: Hotel): Hotel",
 													"horizontalAlignment": 0
@@ -25079,7 +25147,7 @@
 													"font": "Arial;13;0",
 													"left": 909,
 													"top": 400,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "+eliminaHotel(h: Hotel): bool",
 													"horizontalAlignment": 0
@@ -25096,17 +25164,51 @@
 													"font": "Arial;13;0",
 													"left": 909,
 													"top": 415,
-													"width": 181.27978515625,
+													"width": 277.40869140625,
 													"height": 13,
 													"text": "+actualizaHotel(h: Hotel): Hotel",
+													"horizontalAlignment": 0
+												},
+												{
+													"_type": "UMLOperationView",
+													"_id": "AAAAAAGimZQkIpRsfRg=",
+													"_parent": {
+														"$ref": "AAAAAAGhHEhu7xHo1V4="
+													},
+													"model": {
+														"$ref": "AAAAAAGimZQkEpRmo1Q="
+													},
+													"font": "Arial;13;0",
+													"left": 909,
+													"top": 430,
+													"width": 277.40869140625,
+													"height": 13,
+													"text": "+hotelPorId(id: int): Hotel",
+													"horizontalAlignment": 0
+												},
+												{
+													"_type": "UMLOperationView",
+													"_id": "AAAAAAGimZUC7JR6AYQ=",
+													"_parent": {
+														"$ref": "AAAAAAGhHEhu7xHo1V4="
+													},
+													"model": {
+														"$ref": "AAAAAAGimZUC35R0kEc="
+													},
+													"font": "Arial;13;0",
+													"left": 909,
+													"top": 445,
+													"width": 277.40869140625,
+													"height": 13,
+													"text": "+hotelesPorLocalidad(localidad: String): Hotel[*]",
 													"horizontalAlignment": 0
 												}
 											],
 											"font": "Arial;13;0",
 											"left": 904,
 											"top": 350,
-											"width": 191.27978515625,
-											"height": 83
+											"width": 287.40869140625,
+											"height": 113
 										},
 										{
 											"_type": "UMLReceptionCompartmentView",
@@ -25145,8 +25247,8 @@
 									"containerChangeable": true,
 									"left": 904,
 									"top": 312,
-									"width": 190.27978515625,
-									"height": 121,
+									"width": 286.40869140625,
+									"height": 151,
 									"nameCompartment": {
 										"$ref": "AAAAAAGhHEhu7xHi8b0="
 									},
@@ -26121,11 +26223,11 @@
 									"_parent": {
 										"$ref": "AAAAAAGhHDGNxA1Zi6c="
 									},
-									"name": "confirmarReserva",
+									"name": "anhadirHabitaciones",
 									"parameters": [
 										{
 											"_type": "UMLParameter",
-											"_id": "AAAAAAGhZG9prOsgWls=",
+											"_id": "AAAAAAGimZEhl5ROJIE=",
 											"_parent": {
 												"$ref": "AAAAAAGhZGMob+r6RHg="
 											},
@@ -26133,6 +26235,81 @@
 											"type": {
 												"$ref": "AAAAAAGg9utovyC+QAo="
 											}
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZEhmpRPods=",
+											"_parent": {
+												"$ref": "AAAAAAGhZGMob+r6RHg="
+											},
+											"name": "habitacionesSeleccionadas",
+											"type": "Habitaciones",
+											"multiplicity": "*"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZEhnJRQaMM=",
+											"_parent": {
+												"$ref": "AAAAAAGhZGMob+r6RHg="
+											},
+											"type": {
+												"$ref": "AAAAAAGg9utovyC+QAo="
+											},
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "AAAAAAGimZIKVpRUWzM=",
+									"_parent": {
+										"$ref": "AAAAAAGhHDGNxA1Zi6c="
+									},
+									"name": "registrarDatosCliente",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZL3OZRe1W0=",
+											"_parent": {
+												"$ref": "AAAAAAGimZIKVpRUWzM="
+											},
+											"name": "r",
+											"type": {
+												"$ref": "AAAAAAGg9utovyC+QAo="
+											}
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZL3OpRfmxk=",
+											"_parent": {
+												"$ref": "AAAAAAGimZIKVpRUWzM="
+											},
+											"name": "cliente",
+											"type": {
+												"$ref": "AAAAAAGg9wAewCEWQmY="
+											}
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZL3OpRg+kA=",
+											"_parent": {
+												"$ref": "AAAAAAGimZIKVpRUWzM="
+											},
+											"name": "datosPago",
+											"type": {
+												"$ref": "AAAAAAGg9wA2QCFAsNo="
+											}
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZL3O5Rhq9g=",
+											"_parent": {
+												"$ref": "AAAAAAGimZIKVpRUWzM="
+											},
+											"type": {
+												"$ref": "AAAAAAGg9utovyC+QAo="
+											},
+											"direction": "return"
 										}
 									]
 								}
@@ -26504,6 +26681,67 @@
 											"type": {
 												"$ref": "AAAAAAGg9utw1yDnCGs="
 											},
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "AAAAAAGimZQkEpRmo1Q=",
+									"_parent": {
+										"$ref": "AAAAAAGhHDqwjQ7BcjY="
+									},
+									"name": "hotelPorId",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZSLEJRwra4=",
+											"_parent": {
+												"$ref": "AAAAAAGimZQkEpRmo1Q="
+											},
+											"name": "id",
+											"type": "int"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZSLEZRxkbg=",
+											"_parent": {
+												"$ref": "AAAAAAGimZQkEpRmo1Q="
+											},
+											"type": {
+												"$ref": "AAAAAAGg9utw1yDnCGs="
+											},
+											"direction": "return"
+										}
+									]
+								},
+								{
+									"_type": "UMLOperation",
+									"_id": "AAAAAAGimZUC35R0kEc=",
+									"_parent": {
+										"$ref": "AAAAAAGhHDqwjQ7BcjY="
+									},
+									"name": "hotelesPorLocalidad",
+									"parameters": [
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZXI8pR+4O8=",
+											"_parent": {
+												"$ref": "AAAAAAGimZUC35R0kEc="
+											},
+											"name": "localidad",
+											"type": "String"
+										},
+										{
+											"_type": "UMLParameter",
+											"_id": "AAAAAAGimZXI85R/Td0=",
+											"_parent": {
+												"$ref": "AAAAAAGimZUC35R0kEc="
+											},
+											"type": {
+												"$ref": "AAAAAAGg9utw1yDnCGs="
+											},
+											"multiplicity": "*",
 											"direction": "return"
 										}
 									]

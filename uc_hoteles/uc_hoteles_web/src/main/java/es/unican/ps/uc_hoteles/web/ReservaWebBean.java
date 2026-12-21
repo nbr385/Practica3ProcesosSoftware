@@ -4,7 +4,9 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Date;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 import es.unican.ps.uc_hoteles.buissnes.IGestionReservasUsuario;
 import es.unican.ps.uc_hoteles.dominio.DatosCliente;
@@ -12,6 +14,7 @@ import es.unican.ps.uc_hoteles.dominio.DatosPago;
 import es.unican.ps.uc_hoteles.dominio.Habitacion;
 import es.unican.ps.uc_hoteles.dominio.Hotel;
 import es.unican.ps.uc_hoteles.dominio.Reserva;
+import es.unican.ps.uc_hoteles.dominio.TipoHabitacion;
 import es.unican.ps.uc_hoteles.dominio.TipoTarjeta;
 import jakarta.ejb.EJB;
 import jakarta.enterprise.context.SessionScoped;
@@ -28,7 +31,7 @@ public class ReservaWebBean implements Serializable {
     @EJB
     private IGestionReservasUsuario gestionReservas;
 
-    // Paso 1: Búsqueda de hotel (por nombre y/o localidad)
+    // Paso 1: Búsqueda de hotel
     private String localidadBusqueda;
     private List<Hotel> hotelesEncontrados = new ArrayList<>();
     private String nombreHotel;
@@ -38,13 +41,13 @@ public class ReservaWebBean implements Serializable {
     private Date fechaSalida;
 
     // Paso 3: Disponibilidad y selección de habitaciones
-    private List<LineaSeleccionHabitacion> lineasDisponibilidad = new ArrayList<>();
+    private List<Habitacion> habitacionesDisponibles = new ArrayList<>();
+    private Map<TipoHabitacion, Integer> cantidadesSeleccionadas = new HashMap<>();
     private Reserva reservaActual;
 
     // Paso 4: Datos del cliente y pago
     private DatosCliente cliente = new DatosCliente();
     private DatosPago datosPago = new DatosPago();
-
 
     /**
      * Busca hoteles por localidad y/o nombre y navega a listaHoteles.xhtml.
@@ -56,13 +59,11 @@ public class ReservaWebBean implements Serializable {
         hotelesEncontrados = new ArrayList<>();
 
         if (tieneLocalidad) {
-            // Si hay localidad (sola o con nombre), se busca por localidad
             List<Hotel> porLocalidad = gestionReservas.buscarHotelPorLocalidad(localidadBusqueda.trim());
             if (porLocalidad != null) {
                 hotelesEncontrados.addAll(porLocalidad);
             }
         } else if (tieneNombre) {
-            // Si solo hay nombre, se busca por nombre
             Hotel h = gestionReservas.buscarHotelPorNombre(nombreHotel.trim());
             if (h != null) {
                 hotelesEncontrados.add(h);
@@ -123,9 +124,10 @@ public class ReservaWebBean implements Serializable {
             return null;
         }
 
-        lineasDisponibilidad = new ArrayList<>();
+        habitacionesDisponibles = disponibles;
+        cantidadesSeleccionadas = new HashMap<>();
         for (Habitacion h : disponibles) {
-            lineasDisponibilidad.add(new LineaSeleccionHabitacion(h, 0));
+            cantidadesSeleccionadas.put(h.getTipo(), 0);
         }
 
         return "seleccionarHabitaciones";
@@ -136,22 +138,24 @@ public class ReservaWebBean implements Serializable {
      */
     public String seleccionarHabitaciones() {
         if (reservaActual == null) {
-            return "buscarHotel";        
+            return "buscarHotel";
         }
 
         List<Habitacion> seleccionadas = new ArrayList<>();
-        for (LineaSeleccionHabitacion linea : lineasDisponibilidad) {
-            if (linea.getCantidadSeleccionada() < 0) {
+        for (Habitacion hab : habitacionesDisponibles) {
+            Integer cantidad = cantidadesSeleccionadas.get(hab.getTipo());
+            if (cantidad == null || cantidad == 0) {
+                continue;
+            }
+            if (cantidad < 0) {
                 addMensaje("La cantidad no puede ser negativa.");
                 return null;
             }
-            if (linea.getCantidadSeleccionada() > 0) {
-                Habitacion h = new Habitacion();
-                h.setTipo(linea.getHabitacion().getTipo());
-                h.setPrecioPorNoche(linea.getHabitacion().getPrecioPorNoche());
-                h.setDisponibles(linea.getCantidadSeleccionada());
-                seleccionadas.add(h);
-            }
+            Habitacion h = new Habitacion();
+            h.setTipo(hab.getTipo());
+            h.setPrecioPorNoche(hab.getPrecioPorNoche());
+            h.setDisponibles(cantidad);
+            seleccionadas.add(h);
         }
 
         Reserva actualizada = gestionReservas.anhadirHabitaciones(reservaActual, seleccionadas);
@@ -182,12 +186,11 @@ public class ReservaWebBean implements Serializable {
         reservaActual = actualizada;
 
         Reserva guardada = gestionReservas.realizaReserva(reservaActual);
-        if (guardada != null) {
-            reservaActual = guardada;
-        } else {
-            gestionReservas.confirmarReserva(reservaActual);
+        if (guardada == null) {
+            addMensaje("No se pudo confirmar la reserva.");
+            return null;
         }
-
+        reservaActual = guardada;
         return "confirmacionReserva";
     }
 
@@ -200,7 +203,8 @@ public class ReservaWebBean implements Serializable {
         nombreHotel = null;
         fechaEntrada = null;
         fechaSalida = null;
-        lineasDisponibilidad = new ArrayList<>();
+        habitacionesDisponibles = new ArrayList<>();
+        cantidadesSeleccionadas = new HashMap<>();
         reservaActual = null;
         cliente = new DatosCliente();
         datosPago = new DatosPago();
@@ -225,37 +229,6 @@ public class ReservaWebBean implements Serializable {
 
     public TipoTarjeta[] getTiposTarjeta() {
         return TipoTarjeta.values();
-    }
-
-    // Clase auxiliar para vincular cada fila de <h:dataTable> con la cantidad deseada
-    public static class LineaSeleccionHabitacion implements Serializable {
-        private static final long serialVersionUID = 1L;
-        private Habitacion habitacion;
-        private int cantidadSeleccionada;
-
-        public LineaSeleccionHabitacion() {
-        }
-
-        public LineaSeleccionHabitacion(Habitacion habitacion, int cantidadSeleccionada) {
-            this.habitacion = habitacion;
-            this.cantidadSeleccionada = cantidadSeleccionada;
-        }
-
-        public Habitacion getHabitacion() {
-            return habitacion;
-        }
-
-        public void setHabitacion(Habitacion habitacion) {
-            this.habitacion = habitacion;
-        }
-
-        public int getCantidadSeleccionada() {
-            return cantidadSeleccionada;
-        }
-
-        public void setCantidadSeleccionada(int cantidadSeleccionada) {
-            this.cantidadSeleccionada = cantidadSeleccionada;
-        }
     }
 
     // Getters y Setters
@@ -299,12 +272,20 @@ public class ReservaWebBean implements Serializable {
         this.fechaSalida = fechaSalida;
     }
 
-    public List<LineaSeleccionHabitacion> getLineasDisponibilidad() {
-        return lineasDisponibilidad;
+    public List<Habitacion> getHabitacionesDisponibles() {
+        return habitacionesDisponibles;
     }
 
-    public void setLineasDisponibilidad(List<LineaSeleccionHabitacion> lineasDisponibilidad) {
-        this.lineasDisponibilidad = lineasDisponibilidad;
+    public void setHabitacionesDisponibles(List<Habitacion> habitacionesDisponibles) {
+        this.habitacionesDisponibles = habitacionesDisponibles;
+    }
+
+    public Map<TipoHabitacion, Integer> getCantidadesSeleccionadas() {
+        return cantidadesSeleccionadas;
+    }
+
+    public void setCantidadesSeleccionadas(Map<TipoHabitacion, Integer> cantidadesSeleccionadas) {
+        this.cantidadesSeleccionadas = cantidadesSeleccionadas;
     }
 
     public Reserva getReservaActual() {

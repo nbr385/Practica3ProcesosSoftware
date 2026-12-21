@@ -1,6 +1,8 @@
 package es.unican.ps;
 
 import jakarta.ejb.Stateless;
+import jakarta.annotation.security.DeclareRoles;
+import jakarta.annotation.security.RolesAllowed;
 import jakarta.ejb.EJB;
 import es.unican.ps.uc_hoteles.dominio.Reserva;
 import es.unican.ps.uc_hoteles.dominio.Hotel;
@@ -12,6 +14,8 @@ import java.util.List;
 import java.util.ArrayList;
 
 @Stateless
+@DeclareRoles("GERENTE")
+@RolesAllowed("GERENTE")
 public class GestionReservasGerente implements IGestionReservasGerente {
 
     @EJB
@@ -33,7 +37,7 @@ public class GestionReservasGerente implements IGestionReservasGerente {
             }
         }
 
-        // Ordenar las reservas por fecha de entrada si se requiere
+        // Ordenar las reservas por fecha de entrada
         reservasHotel.sort((r1, r2) -> r1.getFechaEntrada().compareTo(r2.getFechaEntrada()));
 
         return reservasHotel;

@@ -14,30 +14,29 @@
         <url-pattern>*.xhtml</url-pattern>
     </servlet-mapping>
 <!--  Configuracion seguridad  -->
-<!--  	<security-constraint>
-		<web-resource-collection>
-			<web-resource-name>VE</web-resource-name>
-			<url-pattern>/*</url-pattern>
-		</web-resource-collection>
-		<auth-constraint>
-			<role-name>PROFESOR</role-name>
-			<role-name>ALUMNO</role-name>
-		</auth-constraint>
-		<user-data-constraint>
-			<transport-guarantee>CONFIDENTIAL</transport-guarantee>
-		</user-data-constraint>
-	</security-constraint>
-
-	<security-role>
-		<role-name>PROFESOR</role-name>
-	</security-role>
-
-	<security-role>
-		<role-name>ALUMNO</role-name>
-	</security-role>
-
-	<login-config>
-		<auth-method>BASIC</auth-method>
-		<realm-name>file</realm-name>
-	</login-config>  -->
+<!-- Restricción para la vista de gerente -->
+<security-constraint>
+    <web-resource-collection>
+        <web-resource-name>AreaGerente</web-resource-name>
+        <url-pattern>/gerente.xhtml</url-pattern>
+    </web-resource-collection>
+    <auth-constraint>
+        <role-name>GERENTE</role-name>
+    </auth-constraint>
+    <user-data-constraint>
+        <transport-guarantee>CONFIDENTIAL</transport-guarantee>
+    </user-data-constraint>
+</security-constraint>
+<!-- Declaración de roles de la aplicación -->
+<security-role>
+    <role-name>GERENTE</role-name>
+</security-role>
+<security-role>
+    <role-name>CLIENTE</role-name>
+</security-role>
+<!-- Modo de autenticación (BASIC es el más rápido; luego puedes pasarlo a FORM si quieres) -->
+<login-config>
+    <auth-method>BASIC</auth-method>
+    <realm-name>file</realm-name>
+</login-config>
 </web-app>

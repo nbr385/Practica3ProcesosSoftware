@@ -176,7 +176,7 @@ public class GestionReservasUsuarioTest {
         assertEquals(1, disponibles.get(1).getDisponibles());
     }
 
-    @Test //Este test ahora con la capa de presentacion que ya nos asegura datos validos no seria necesario
+    @Test
     void testConsultarDisponibilidadFechasInvertidasONulasDevuelveNull() {
         Date entrada = aDate(2026, 7, 15);
         Date salida = aDate(2026, 7, 10);
@@ -212,7 +212,6 @@ public class GestionReservasUsuarioTest {
 
     private ReservaTipoHabitacion crearLinea(Habitacion hab, int cantidad) {
         ReservaTipoHabitacion rth = new ReservaTipoHabitacion();
-        // Ajusta estos dos setters a los nombres exactos de tu clase ReservaTipoHabitacion
         rth.setTipoHabitacion(hab);
         rth.setNumHabitaciones(cantidad);
         return rth;

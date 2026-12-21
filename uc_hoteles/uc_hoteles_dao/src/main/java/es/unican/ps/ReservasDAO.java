@@ -15,16 +15,25 @@ public class ReservasDAO implements IReservasDAO {
     @PersistenceContext(unitName = "UCHoteles")
     private EntityManager em;
 
+    /**
+     * @see IReservasDAO#reserva(int)
+     */
     @Override
     public Reserva reserva(int id) {
         return em.find(Reserva.class, id);
     }
 
+    /**
+     * @see IReservasDAO#reservas()
+     */
     @Override
     public List<Reserva> reservas() {
         return em.createQuery("SELECT r FROM Reserva r", Reserva.class).getResultList();
     }
 
+    /**
+     * @see IReservasDAO#creaReserva(Reserva)
+     */
     @Override
     public Reserva creaReserva(Reserva r) {
         if (r == null) {
@@ -45,6 +54,9 @@ public class ReservasDAO implements IReservasDAO {
         return r;
     }
 
+    /**
+     * @see IReservasDAO#eliminaReserva(Reserva)
+     */
     @Override
     public boolean eliminaReserva(Reserva r) {
         if (r == null) {
@@ -66,6 +78,9 @@ public class ReservasDAO implements IReservasDAO {
         return true;
     }
 
+    /**
+     * @see IReservasDAO#actualizaReserva(Reserva)
+     */
     @Override
     public Reserva actualizaReserva(Reserva r) {
         if (r == null) {

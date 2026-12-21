@@ -14,6 +14,9 @@ public class HotelesDAO implements IHotelesDAO {
     @PersistenceContext(unitName = "UCHoteles")
     private EntityManager em;
 
+    /**
+     * @see IHotelesDAO#hotel(String)
+     */
     @Override
     public Hotel hotel(String nombre) {
         if (nombre == null) {
@@ -26,16 +29,25 @@ public class HotelesDAO implements IHotelesDAO {
 
     }
 
+    /**
+     * @see IHotelesDAO#hotelporId(long)
+     */
     @Override
     public Hotel hotelporId(long id) {
         return em.find(Hotel.class, id);
     }
 
+    /**
+     * @see IHotelesDAO#hoteles()
+     */
     @Override
     public List<Hotel> hoteles() {
         return em.createQuery("SELECT h FROM Hotel h", Hotel.class).getResultList();
     }
 
+    /**
+     * @see IHotelesDAO#crearHotel(Hotel)
+     */
     @Override
     public Hotel crearHotel(Hotel h) {
         if (h == null) {
@@ -45,6 +57,9 @@ public class HotelesDAO implements IHotelesDAO {
         return h;
     }
 
+    /**
+     * @see IHotelesDAO#eliminaHotel(Hotel)
+     */
     @Override
     public boolean eliminaHotel(Hotel h) {
         if (h == null) {
@@ -68,6 +83,9 @@ public class HotelesDAO implements IHotelesDAO {
         return true;
     }
 
+    /**
+     * @see IHotelesDAO#actualizaHotel(Hotel)
+     */
     @Override
     public Hotel actualizaHotel(Hotel h) {
         if (h == null) {
@@ -76,6 +94,9 @@ public class HotelesDAO implements IHotelesDAO {
         return em.merge(h);
     }
 
+    /**
+     * @see IHotelesDAO#hotelesPorLocalidad(String)
+     */
     @Override
     public List<Hotel> hotelesPorLocalidad(String localidad) {
         return em.createQuery(
